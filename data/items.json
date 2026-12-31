@@ -1,0 +1,3567 @@
+[
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>The potion Dame Gold entrusts to the party for her brother (see 1.9). Taken by the raiders and later carried off by Captain Girana; found at last in the hold of the Water Dragon (island H) as Dame Gold&#x27;s Medicine.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 1.9 The Mission</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Dame Gold's Potion",
+"_id": "6i6QLke0wNy1KjCM",
+"folder": "Items"
+},
+{
+"name": "Greaser",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d12",
+"smRange": "1-8",
+"lRange": "1-12"
+},
+"speed": "5",
+"acAdj": [
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+0,
+0,
+1,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 60.0,
+"weightText": "60",
+"source": "Slave Lords",
+"cost": "15 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 3,
+"dmg": 3,
+"vs": []
+},
+"description": "<ul><li>Long sword +3, intelligent (Int 17, Ego 9), telepathic. Its possessor is immune to magic missile. Detects good in a 10-foot radius. Teleport once a day (Ragnar uses it to escape to Highport or elsewhere in Elredd).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 1.19 The Broken Rudder (Ragnar Ruvik)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "x9E3BlYsE7zIF4gI",
+"folder": "Items"
+},
+{
+"name": "Figurine of Wondrous Power (Golden Lions)",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "100*",
+"gpValue": "1,000*",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>The caravan master&#x27;s golden lions.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 1.21 Leaving Town (caravan master)</p><p>All figurines share these traits: each looks like a small statuette only an inch or so high, but when it is tossed down and a command word spoken, it becomes a living creature that obeys and serves its owner. A figurine destroyed in statuette form is ruined forever, its magic gone. One slain in animal form just turns back into a statuette and can be used again later, as long as the statuette is not broken. Roll for the type:</p><p class=\"rows\">01-15 ebony fly<br>16-30 golden lions (pair)<br>31-40 ivory goats (trio)<br>41-55 marble elephant<br>56-65 obsidian steed<br>66-85 onyx dog<br>86-00 serpentine owl</p><p><strong>Ebony fly:</strong> grows to the size of a pony: armor class 4, 4 + 4 hit dice, air maneuverability class C, flying at 48” without a rider, 36” carrying up to 210 pounds, and 24” carrying 211 to 350 pounds. It can be used at most 3 times per week, 12 hours per day. After 12 hours, or whenever the command word is spoken, it shrinks back to a statuette.</p><p><strong>Golden lions:</strong> a pair that become 2 normal adult male lions (armor class 5/6, 5 + 2 hit dice, normal attacks). If slain in combat, they cannot be brought back from statuette form for 1 full week; otherwise they can be used once every day. They grow and shrink when the command word is spoken.</p><p><strong>Ivory goats:</strong> a trio, each looking slightly different because each has a different function. After 3 uses each goat loses its magic forever.</p><ol><li><strong>Goat of Travelling:</strong> a fast, tireless mount: armor class 6, 24 hit points, 2 horn attacks for 1-8 each (treat as a 4 hit dice monster). It moves 48” carrying 280 pounds or less, −1” for each extra 14 pounds. It can travel at most 1 day each week (continuously, or in any combination of periods totalling 24 hours). Then, or when the command word is spoken, it returns to small form for at least 1 day before it can be used again.</li><li><strong>Goat of Travail:</strong> becomes an enormous creature, bigger than a bull, with sharp hooves (4-10/4-10), a vicious bite (2-8) and a pair of exceptionally large, wicked horns (2-12/2-12). When charging it can only use its horns, but adds +6 to each hit that round (8-18 h.p. per horn). It is armor class 0, has 96 hit points, attacks as a 16 hit dice monster and moves 24”. It can be called to life only once per month.</li><li><strong>Goat of Terror:</strong> becomes a destrier-like mount: 36” movement, armor class 2, 48 hit points, and no attacks of its own. But its rider can use its horns as weapons: one as a +3 spear (lance), the other as a +6 sword. When ridden against an opponent it radiates terror in a 3” radius; any opponent there must save versus magic or lose 50% of strength and suffer at least −3 “to hit”, from the weakness of terror. When all opponents are slain, or on command, it returns to statuette form. It can be used once every 2 weeks.</li></ol><p><strong>Marble elephant:</strong> the largest figurines, each about the size of a human hand. On command it grows to the size and statistics of a real elephant, or shrinks back. It obeys its commander completely, serving as beast of burden, mount, or attacking alone. Roll for its type:</p><p class=\"rows\">01-50 Asiatic (Elephant)<br>51-90 African (Loxodont)<br>91-93 Prehistoric (Mammoth)<br>94-00 Prehistoric (Mastodon)</p><p>Details of each are in the MM. It can be used for at most 24 hours at a time, 4 times per month.</p><p><strong>Obsidian steed:</strong> a small, nearly shapeless lump of black stone; only careful inspection shows it vaguely resembles a four-legged animal, though it radiates magic if detected. On command it becomes a true nightmare that can be ridden, but if the rider is good, it is 10% likely each use to carry its “master” to the floor of the first layer of Hades and then turn back into a statuette. See MM for the nightmare. It can be used for up to 24 hours, once per week. When it becomes astral or ethereal, its rider and gear do too, so it makes travel to other planes easy.</p><p><strong>Onyx dog:</strong> becomes a creature like a war dog, but with intelligence 8-10, able to speak the common tongue, and with exceptional senses. By scent it can follow the trail of a known creature 100% of the time if the trail is 1 hour old or less, −10% per hour after that, though false trails, breaks, water, and masking or blocking substances or scents can throw it off. It has 90’ infravision, and spots hidden things (such as in shadows) 80% of the time, normally invisible things 65%, and astral, ethereal and out-of-phase things 50%. For details see DOG, WAR in the MM. It can be used for up to 6 continuous hours, once per week, and obeys only its owner.</p><p><strong>Serpentine owl:</strong> on command becomes a normal-sized horned owl (AC 7; 24” move; 2-4 hit points; attacks for 1-2/1-2 hit points), or a giant owl, though the giant form can be used only 3 times, after which the statuette loses all its magic. In normal size it moves with 95% silence, has 90’ infravision, and sees in normal above-ground darkness as if in full light, twice as well as a human. Its hearing can detect a mouse moving 60’ away, so silent movement chances against it are halved. It communicates telepathically with its owner, reporting everything it sees and hears as well as its (low, 2-4) intelligence allows. In giant size it is in every way a giant owl (see Owl, giant, in the MM). Like most other figurines, it readily obeys all its owner’s commands.</p><p class=\"item-ref\">Experience points 100* · Sale value 1,000* gp · DMG E3, UA III.E.3</p>",
+"rolls": [
+{
+"label": "Type",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d100",
+"rows": [
+{
+"lo": 1,
+"hi": 15,
+"text": "ebony fly",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 16,
+"hi": 30,
+"text": "golden lions (pair)",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 31,
+"hi": 40,
+"text": "ivory goats (trio)",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 41,
+"hi": 55,
+"text": "marble elephant",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 56,
+"hi": 65,
+"text": "obsidian steed",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 66,
+"hi": 85,
+"text": "onyx dog",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 86,
+"hi": 100,
+"text": "serpentine owl",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"weightSource": "dm",
+"weight": 5,
+"weightRef": ""
+},
+"_id": "0X2mHgk3lFzqLuKg",
+"folder": "Items"
+},
+{
+"name": "Net of Entrapment",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000",
+"gpValue": "7,500",
+"category": "misc",
+"usable": "C,F,T",
+"description": "<ul><li>Carried by the fighter of the capturing party.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 1.23 Captured! (8th level fighter)</p><p>A magical rope net so strong that strength under 20 cannot break it, and it counts as AC –10 against blows meant to cut it. (Sawing with a dagger or sword will not work; it must be hacked to cut a strand.) Each net is 10’ square with ¼’ mesh.</p><ul><li>It can be thrown 20’ to cover and close on opponents; each one in its area must save versus magic to avoid being caught.</li><li>It can be hung from a ceiling (or generally overhead) and dropped on a command word.</li><li>It can be laid on the floor and close upward on command, stretching to enclose up to a 5’ cube.</li></ul><p>Its owner can loosen it on command.</p><p class=\"item-ref\">Experience points 1,000 · Sale value 7,500 gp · DMG E4, UA III.E.4</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 50,
+"weightRef": "2e PHB p.91: fishing net, 10 ft. sq., 5 lb (DMG: each net is 10’ square)"
+},
+"_id": "1HH0gzgNRiWhEcDW",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Slipped onto the characters if they fought valiantly against the octopi: a small knife (1-2 damage), a healing potion, 10 gp, a 500 gp ruby, a slip reading &#x27;Hardoquin of The Swinging Man, see him&#x27;, a tinderbox and a rusty key.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 1.23 Captured! (remorseful captain)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Captain's Hidden Gifts",
+"_id": "JTYqPuTPBSCu4R2a",
+"folder": "Items"
+},
+{
+"name": "Flame Tongue (Girana's)",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d12",
+"smRange": "1-8",
+"lRange": "1-12"
+},
+"speed": "5",
+"acAdj": [
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+0,
+0,
+1,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 60.0,
+"weightText": "60",
+"source": "Slave Lords",
+"cost": "15 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"description": "<ul><li>Captain Girana&#x27;s long sword +1, flame tongue (see the DMG flame tongue powers).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 1.26 The Crew of the Ghoul</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "7kRZwMqCotdQHTAw",
+"folder": "Items"
+},
+{
+"name": "Ring of Spell Storing (Sundew's Lair)",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "2,500",
+"gpValue": "22,500",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Holds friends, shatter and jump.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Temple 5b</p><p>Holds 2-5 (d4 + 1) spells, which the wearer can cast as if he or she were a spell caster of the level needed for each. The class of spells is determined as for scrolls, and the level of each spell as follows:</p><ul><li>cleric: d6 (on a 6, roll d4 instead)</li><li>druid: as cleric</li><li>magic-user: d8 (on an 8, roll d6 instead)</li><li>illusionist: as cleric</li></ul><p>Which spell of each level is also random. The ring empathically tells the wearer the names of its spells. Once class, level and spells are set, they never change. A spell cast from the ring can only be put back by a character of the right class and level (a 12th level magic-user is needed to restore a 6th level magic-user spell). Each stored spell takes 5 segments to cast.</p><p class=\"item-ref\">Experience points 2,500 · Sale value 22,500 gp · DMG C, UA III.C</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "tMXPPGXgJvd2CspY",
+"folder": "Items"
+},
+{
+"name": "Gauntlets of Dexterity",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000",
+"gpValue": "10,000",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>One pair in the temple&#x27;s inner courtyard debris, another in the grotto of terror.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Temple 9 (inner courtyard); catacombs 7b</p><p>Look like ordinary light leather gloves (though they radiate magic), and magically size themselves to fit any hand from a huge human’s to a small halfling’s. They raise dexterity by 4 points if it is 6 or less, by 2 points if 7-13, and by 1 point if 14 or higher. They also let a non-thief pick pockets and open locks as a 4th level thief; worn by a thief, they add 10% to his or her normal chances for those skills.</p><p class=\"item-ref\">Experience points 1,000 · Sale value 10,000 gp · DMG E3, UA III.E.3</p>",
+"rolls": [],
+"weightSource": "dm",
+"weight": 10,
+"weightRef": ""
+},
+"_id": "jqSBX8DbaI8oFr9E",
+"folder": "Items"
+},
+{
+"name": "Ring of Protection +2 (Winch Room)",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "2,000-4,000",
+"gpValue": "10,000-20,000",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Worn by the half-orc fighter in the outer portcullis winch room: +2.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Temple 16b</p><p>Improves the wearer’s armor class and saving throws against all forms of attack: a +1 ring improves AC by 1 (say from 10 to 9) and gives +1 on saving throws. It works together with all other magical protection items, except:</p><ol><li>It does not improve armor class if magical armor is worn, though it still adds to saving throws.</li><li>Several rings of protection on the same person, or in the same area, do not combine; only one works (the strongest, if they differ), so two +2 rings are still only +2.</li></ol><p>Roll for the ring’s value:</p><p class=\"rows\">01-70 +1<br>71-82 +2<br>83 +2, 5’ radius protection<br>84-90 +3<br>91 +3, 5’ radius protection<br>92-97 +4 on AC, +2 on saving throws<br>98-00 +6 on AC, +1 on saving throws</p><p>The 5’ radius bonus applies to all creatures within that circle, but only to their saving throws; only the wearer gains the armor class bonus.</p><p class=\"item-ref\">Experience points 2,000-4,000 · Sale value 10,000-20,000 gp · DMG C, UA III.C</p>",
+"protection": {
+"kind": "ring",
+"ac": 1,
+"save": 1
+},
+"rolls": [
+{
+"label": "Bonus",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d100",
+"rows": [
+{
+"lo": 1,
+"hi": 70,
+"text": "+1",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 71,
+"hi": 82,
+"text": "+2",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 83,
+"hi": 83,
+"text": "+2, 5' radius protection",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 84,
+"hi": 90,
+"text": "+3",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 91,
+"hi": 91,
+"text": "+3, 5' radius protection",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 92,
+"hi": 97,
+"text": "+4 on AC, +2 on saving throws",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 98,
+"hi": 100,
+"text": "+6 on AC, +1 on saving throws",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "pz807RzRAM2hXsv1",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A small gray stone that works like a potion of diminution on whoever holds it while it operates: 2-5 turns or until let go. Each use costs a charge; 1-6 charges.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Temple 18 (poorbox troll)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Stone of Diminution",
+"_id": "QvFVKx3rqiIMNoW7",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Three apples covered with glittering silver-blue mold in a leather sack. The mold is beneficial: eating one apple cures any non-magical disease.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 4 (food storage)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Silver-Blue Mold Apple",
+"_id": "Unow1bFOIQ0KurR5",
+"folder": "Items"
+},
+{
+"name": "Pearl of Wisdom (Brooch)",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "500",
+"gpValue": "5,000",
+"category": "misc",
+"usable": "C",
+"description": "<ul><li>Set in a brooch worn by the trap door operator.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 18b</p><p>Looks like a normal pearl, but a cleric who keeps it for 1 month gains 1 point of wisdom at the end of the 30 days. After that the cleric must keep it on his or her person, or the point is lost. 1 in 20 are cursed and work in reverse; once the point of wisdom is lost, the pearl turns to powder, and the loss is permanent unless restored by magic such as a wish or a Tome of Understanding.</p><p class=\"item-ref\">Experience points 500 · Sale value 5,000 gp · DMG E4, UA III.E.4</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 gem 1-5 (midpoint)"
+},
+"_id": "zplTD2fi3KT4eprP",
+"folder": "Items"
+},
+{
+"name": "Luckstone",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "3,000",
+"gpValue": "25,000",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>+1 on all saving throws.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 19a (female fighter)</p><p>Usually a bit of roughly polished agate or similar mineral. Its owner gains +1 (+5% where applicable) on all rolls about whether something bad happens to the character, such as saving, slipping, dodging, etc. It does not affect “to hit”, damage or spell failure rolls. It also gives ±1%-10% (as the owner chooses) on rolls to determine magic items or divide treasure, and always gives the most favorable results.</p><p class=\"item-ref\">Experience points 3,000 · Sale value 25,000 gp · DMG E5, UA III.E.5</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 gem 1-5 (midpoint)"
+},
+"_id": "429XhI1NAuTri0KE",
+"folder": "Items"
+},
+{
+"name": "Ring of Shooting Stars",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "3,000",
+"gpValue": "15,000",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Worn by the caravan magic-user.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 19a (magic-user)</p><p>Has 2 modes, both working only in relative darkness. Range, duration and area are the minimum for the comparable spell unless stated otherwise, and each function takes 5 segments.</p><p><strong>At night under the open sky:</strong></p><ul><li>dancing lights (once per hour), as the spell;</li><li>light (twice per night), 12” range, as the spell;</li><li>ball lightning (once per night), see below;</li><li>shooting stars (special), see below.</li></ul><p><strong>Ball lightning:</strong> releases 1 to 4 balls of lightning, as the wearer chooses, looking exactly like dancing lights and controlled the same way. They have a 12” range and 4 round duration, move 4” per round, and are about 3’ across. Any creature a ball touches or comes near discharges it (a save versus magic halves the damage, since the contact was across an air gap). They can be released together or one at a time, within 1 round or as needed through the night. Damage per ball: 4 balls, 2-8 hit points each; 3 balls, 2-12 each; 2 balls, 5-20 each; 1 ball, 4-48.</p><p><strong>Shooting stars:</strong> glowing missiles with fiery trails, much like a meteor swarm; 3 can be released each week, together or one at a time. Each flies straight up to 7” and bursts at the end of its range unless it hits an object or creature first. A creature hit takes 12 hit points from the impact plus 24 from the burst (as a fireball, in a 1” diameter sphere). Creatures within the burst save versus magic for half (12 hit points), otherwise taking the full 24. A creature in the missile’s path must save versus magic or be hit, at −3 within 2” of the wearer, −1 from 2” to 4”, normal beyond 4”.</p><p><strong>Indoors at night, or underground:</strong></p><ul><li>faerie fire (twice per day), as the spell;</li><li>spark shower (once per day): a flying cloud of sizzling purple sparks fanning out 20’ from the ring to a width of 10’. Creatures in it take 2-8 hit points of damage each, or 4-16 if wearing metal armor or holding a metal weapon.</li></ul><p class=\"item-ref\">Experience points 3,000 · Sale value 15,000 gp · DMG C, UA III.C</p>",
+"rolls": [
+{
+"label": "Ball lightning (per ball, save for half)",
+"kind": "dmg",
+"formula": "",
+"save": "half",
+"each": "",
+"fn": "Ball lightning",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [
+{
+"label": "4 balls",
+"formula": "2d4",
+"rows": []
+},
+{
+"label": "3 balls",
+"formula": "2d6",
+"rows": []
+},
+{
+"label": "2 balls",
+"formula": "5d4",
+"rows": []
+},
+{
+"label": "1 ball",
+"formula": "4d12",
+"rows": []
+}
+],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Shooting star impact",
+"kind": "dmg",
+"formula": "12",
+"save": "",
+"each": "",
+"fn": "Shooting star",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Shooting star burst",
+"kind": "dmg",
+"formula": "24",
+"save": "half",
+"each": "",
+"fn": "Shooting star",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Spark shower",
+"kind": "dmg",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Spark shower",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [
+{
+"label": "No metal armor or weapon",
+"formula": "2d4",
+"rows": []
+},
+{
+"label": "Metal armor or weapon",
+"formula": "4d4",
+"rows": []
+}
+],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "znd3hwgf5lvW8EVN",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A map of the caravan route drawn by someone who knows it: only principal landmarks, no times or distances; it needs careful study to be useful.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 19a (merchant)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Caravan Route Map",
+"_id": "Sn8qUYaxiDkqm5mN",
+"folder": "Items"
+},
+{
+"name": "Dagger +1, +2 vs. Magic-users and Enchanted Creatures",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "both",
+"damage": {
+"sm": "1d4",
+"l": "1d3",
+"smRange": "1-4",
+"lRange": "1-3"
+},
+"speed": "2",
+"acAdj": [
+-4,
+-4,
+-3,
+-3,
+-2,
+-2,
+0,
+0,
+1,
+1,
+3
+],
+"missile": {
+"rate": "2",
+"short": 1,
+"medium": 2,
+"long": 3,
+"acAdj": [
+-7,
+-6,
+-5,
+-4,
+-3,
+-2,
+-1,
+-1,
+0,
+0,
+1
+]
+},
+"weight": 10.0,
+"weightText": "10",
+"source": "Slave Lords",
+"cost": "2 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"description": "<ul><li>+2 vs. magic-users and enchanted creatures.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 12 (largest ogre)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "PYxQ6jPLujcGlVEE",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "",
+"description": "<ul><li>A magic-user scroll with one spell: invisibility.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 16a</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Scroll of Invisibility",
+"_id": "Se593wmeECYzp057",
+"folder": "Items"
+},
+{
+"name": "Potion of Invisibility (Blucholtz)",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "250",
+"gpValue": "500",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Sturm sips it an eighth at a time (3-6 turns each).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Sewer 21 (Sturm Blucholtz)</p><p>Gives invisibility like the spell of the same name (q.v.). Since combat ends the invisibility, the owner can drink a single gulp, 1/8 of the contents, to become invisible for 3-6 turns.</p><p class=\"item-ref\">Experience points 250 · Sale value 500 gp · DMG A, UA III.A</p>",
+"rolls": [
+{
+"label": "A single gulp (turns)",
+"kind": "dur",
+"formula": "1d4+2",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Duration (DMG: potions last 4 turns plus 1-4 unless stated)",
+"kind": "dur",
+"formula": "1d4+4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "kwOz67yRsLCK3DSb",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Gorgeously illuminated on vellum: Sturm Bucholtz is elevated to the Outer Council of the Lords with all its rights, including appearing within the walls of Suderham with a guard of five; any of the Brotherhood who interferes with him forfeits his safety. &#x27;By the Sponsorship of Edralve and the acclamation of the Nine.&#x27;</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Captured Documents (sewer 21)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Letter from the Council",
+"_id": "yc6bJz9zvxqNzPPY",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>The third letter, in a different hand: Edralve plots with Sturm to hide the true profits of the Safeton raid, ransom Dame Gold themselves, and send her with Alforas by the southern route to the mountains. Planted by Stalman Klim to frame Edralve.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Captured Documents (sewer 21)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Edralve's Letter (Forged)",
+"_id": "YGVu4ICzCD1D4enW",
+"folder": "Items"
+},
+{
+"name": "Sundancer",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d12",
+"smRange": "1-8",
+"lRange": "1-12"
+},
+"speed": "5",
+"acAdj": [
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+0,
+0,
+1,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 60.0,
+"weightText": "60",
+"source": "Slave Lords",
+"cost": "15 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"description": "<ul><li>Gorbin&#x27;s sword +1.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 8c (Gorbin Stalworth)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "70wDwGqWO2kOkyKh",
+"folder": "Items"
+},
+{
+"name": "Cloak of Protection +2",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000*",
+"gpValue": "10,000*",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>+2. Stolen from a new slave; the sergeant does not know its powers.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 25 (mind-numbed sergeant)</p><p>All forms look like normal garments, of cloth or leather. Each plus of the cloak improves the wearer’s armor class by 1 and adds to saving throws: a +1 cloak would make armor class 10 (no armor) into armor class 9 and add +1 to saving throws. Roll for its power:</p><table class=\"book-table\"><tr><th>d%</th><th>Cloak</th></tr><tr><td>01-35</td><td>+1 cloak</td></tr><tr><td>36-65</td><td>+2 cloak</td></tr><tr><td>66-85</td><td>+3 cloak</td></tr><tr><td>86-95</td><td>+4 cloak</td></tr><tr><td>96-00</td><td>+5 cloak</td></tr></table><p>It can be combined with other items, or worn with leather armor. It does not work with any magical armor, any normal armor other than leather, or any shield.</p><p class=\"item-ref\">Experience points 1,000* · Sale value 10,000* gp · DMG E2, UA III.E.2</p>",
+"protection": {
+"kind": "cloak",
+"ac": 1,
+"save": 1
+},
+"rolls": [],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 robe or cloak, worn"
+},
+"_id": "0zIZLJrXvLQ2kimY",
+"folder": "Items"
+},
+{
+"name": "Periapt of Proof against Poison",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "1,500",
+"gpValue": "12,500",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Hidden by Icar.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 17a (hidden in the stuffed bear&#x27;s eye)</p><p>Indistinguishable from the other periapts. Its owner gets a 10% chance per plus to save against poisons that normally allow no saving throw, a normal saving throw against poisons that are usually saved against at a penalty, and its plus added to all other saves against poison. Roll for its plus:</p><p class=\"rows\">1-8 +1<br>9-14 +2<br>15-18 +3<br>19-20 +4</p><p class=\"item-ref\">Experience points 1,500 · Sale value 12,500 gp · DMG E4, UA III.E.4</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "eyssIrMocTor5Ugb",
+"folder": "Items"
+},
+{
+"name": "Sling of Seeking +2",
+"type": "weapon",
+"img": "icons/svg/target.svg",
+"system": {
+"attackType": "missile",
+"damage": {
+"sm": "1d4+1",
+"l": "1d6+1",
+"smRange": "2-5",
+"lRange": "2-7"
+},
+"speed": "",
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"missile": {
+"rate": "1",
+"short": 5,
+"medium": 10,
+"long": 20,
+"acAdj": [
+-3,
+-3,
+-2,
+-2,
+-1,
+0,
+0,
+0,
+2,
+1,
+3
+]
+},
+"weight": 5,
+"weightText": "5",
+"source": "Slave Lords",
+"ammo": "Sling Bullet",
+"weightSource": "derived",
+"weightRef": "OSRIC 3 PG p.78: sling 0.5 lb",
+"cost": "15 sp (sling and a dozen bullets; bullets 10 sp a score)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 2,
+"dmg": 0,
+"vs": []
+},
+"description": "<ul><li>Sling of seeking +2, with 20 bullets.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 19 (hobgoblin subchief)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "EUC5klHmGxlaneKA",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "wand",
+"usable": "",
+"description": "<ul><li>A thin wand of wood. Struck against a locked or bound object, it opens it as a knock spell. 12 charges.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 31 (Estelrath Tancred)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Springerie (Wand of Opening)",
+"_id": "YyZFn5DHeAJa7JOV",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Papers detailing the slave route; they lead the party to the next stage of the adventure.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 31 (Estelrath&#x27;s chest)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Slave Route Papers",
+"_id": "QIMF5ZsmKdotnj1c",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A heavy bow only a character of Strength 18 can bend; it adds the user&#x27;s Strength damage bonus to its arrows.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 32</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Executioner's Strength Bow",
+"_id": "BiyP33pjy7ZGylOa",
+"folder": "Items"
+},
+{
+"name": "Death's Master",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d10",
+"l": "3d6",
+"smRange": "1-10",
+"lRange": "3-18"
+},
+"speed": "10",
+"acAdj": [
+2,
+2,
+2,
+2,
+2,
+2,
+3,
+3,
+3,
+1,
+0
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 250.0,
+"weightText": "250",
+"source": "Slave Lords",
+"cost": "30 gp",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"description": "<ul><li>Icar&#x27;s two-handed sword +1.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 35 (Icar)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "HnRTsvLYgAQsdgB0",
+"folder": "Items"
+},
+{
+"name": "Ring of Fire Resistance (Icar)",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000",
+"gpValue": "5,000",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Icar is immune to normal fire, saves at +4 vs. magical fire and takes 2 less per die of magical fire damage.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 35 (Icar)</p><p>The wearer is completely immune to normal fires: torches, flaming oil, bonfires, etc.</p><ul><li><strong>Very hot fires</strong> (very large hot fires, molten lava, demon immolation, hell hound breath, or a wall of fire spell) do 10 hit points of damage per round (1 per segment) if the wearer is right in them.</li><li><strong>Exceptionally hot fires</strong> (red dragon breath, pyrohydra breath, fireballs, flame strike, fire storm, etc.) are saved against at +4, and damage is −2 per die, but never less than 1 per die.</li></ul><p>(As a rule of thumb, very hot fires are those with a maximum initial exposure of up to 24 hit points; exceptionally hot, 25 or more.)</p><p class=\"item-ref\">Experience points 1,000 · Sale value 5,000 gp · DMG C, UA III.C</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "LU4ijgONhcQ1VcNy",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Written in raised script so the blind Icar can read it (others need comprehend languages): asks that newly acquired slaves be sent for questioning and gives directions that start the party toward Suderham.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 35 (kitchen cupboard)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Slave Lords' Letter to Icar",
+"_id": "PZJZDSFpSrKaoA56",
+"folder": "Items"
+},
+{
+"name": "Ring of Warmth",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000",
+"gpValue": "5,000",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Several appear in the adventure.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 39 (Icar&#x27;s coffer); catacombs 3; Edralve</p><p>Keeps the wearer warm even in extreme cold with no clothing at all. It also restores cold damage at 1 hit point per turn, gives +2 on saving throws against cold-based attacks, and reduces damage from them by 1 per die (−1).</p><p class=\"item-ref\">Experience points 1,000 · Sale value 5,000 gp · DMG C, UA III.C</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "lXjic4rZxtb9B5GT",
+"folder": "Items"
+},
+{
+"name": "Quaal's Feather Token",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "500/1,000",
+"gpValue": "2,000/7,000",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Type not stated in the book: Unknown; choose one.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 39 (Icar&#x27;s coffer)</p><p>A small magical device of various forms, each meant for a special need and usable only once:</p><table class=\"book-table\"><tr><th>d20</th><th>Token</th></tr><tr><td>1-4</td><td>Anchor: moors a craft so it cannot move for 1 full day (or until the owner commands otherwise).</td></tr><tr><td>5-7</td><td>Bird: drives off any kind of hostile flying creatures, or serves as transport equal in every way to a roc of the largest size (1 day duration).</td></tr><tr><td>8-10</td><td>Fan: forms a huge flapping fan that can make a strong breeze (cf. THE ADVENTURE, WATERBORNE ADVENTURES) over an area large enough to drive one ship. This wind does not add to existing wind: it cannot turn a strong breeze into a gale, but can be used against it to make an area of relative calm or lighter winds (though not to change wave size in a storm, of course). It can be used up to eight hours a day, and does not work on land.</td></tr><tr><td>11-13</td><td>Swan boat: forms a huge swan-like boat that swims at 24”, carrying 8 horses and gear or 32 men or any equal combination (duration 1 day).</td></tr><tr><td>14-18</td><td>Tree: makes a great oak spring up: 6’ diameter trunk, 60’ height, 40’ top diameter.</td></tr><tr><td>19-20</td><td>Whip: a huge leather whip appears and is wielded against any opponent desired (+1 weapon, 9th level fighter “to hit” probability, 2-7 hit points of damage plus save versus magic or be bound fast for 2-7 rounds) for up to 6 turns. (Cf. Dancing Sword.)</td></tr></table><p>Other similar tokens may be added as desired.</p><p>TABLE (III.E.) 5.</p><p class=\"item-ref\">Experience points 500/1,000 · Sale value 2,000/7,000 gp · DMG E4, UA III.E.4</p>",
+"rolls": [
+{
+"label": "Whip token",
+"kind": "dmg",
+"formula": "1d6+1",
+"save": "",
+"each": "",
+"fn": "Whip",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Whip: bound fast on a failed save (rounds)",
+"kind": "dur",
+"formula": "1d6+1",
+"save": "",
+"each": "",
+"fn": "Whip",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "dm",
+"weight": 1,
+"weightRef": ""
+},
+"_id": "00fNoeugqYIrY3wI",
+"folder": "Items"
+},
+{
+"name": "Potion of Undead Control",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "700",
+"gpValue": "2,500",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>In Icar&#x27;s locked brass coffer.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Fort 39 (Icar&#x27;s coffer)</p><p>The drinker can in effect charm certain undead (ghasts, ghosts, ghouls, shadows, skeletons, spectres, wights, wraiths, vampires and zombies), much like the magic-user spell charm person (q.v.), up to a maximum of 16 hit dice of undead, dropping any hit point additions (4 + 1 counts as 4 hit dice). Only undead with intelligence get saving throws versus magic, made at −2 because of the potion’s power. The effect wears off in 5-20 rounds. Roll d10 for the type of undead each potion affects:</p><table class=\"book-table\"><tr><th>d10</th><th>Undead type</th></tr><tr><td>1</td><td>Ghasts</td></tr><tr><td>2</td><td>Ghosts</td></tr><tr><td>3</td><td>Ghouls</td></tr><tr><td>4</td><td>Shadows</td></tr><tr><td>5</td><td>Skeletons</td></tr><tr><td>6</td><td>Spectres</td></tr><tr><td>7</td><td>Wights</td></tr><tr><td>8</td><td>Wraiths</td></tr><tr><td>9</td><td>Vampires</td></tr><tr><td>0</td><td>Zombies</td></tr></table><p class=\"item-ref\">Experience points 700 · Sale value 2,500 gp · DMG A, UA III.A</p>",
+"rolls": [
+{
+"label": "Duration (rounds)",
+"kind": "dur",
+"formula": "5d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Kind of undead",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d10",
+"rows": [
+{
+"lo": 1,
+"hi": 1,
+"text": "ghasts",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 2,
+"hi": 2,
+"text": "ghosts",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 3,
+"hi": 3,
+"text": "ghouls",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 4,
+"hi": 4,
+"text": "shadows",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 5,
+"hi": 5,
+"text": "skeletons",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 6,
+"hi": 6,
+"text": "spectres",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 7,
+"hi": 7,
+"text": "wights",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 8,
+"hi": 8,
+"text": "wraiths",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 9,
+"hi": 9,
+"text": "vampires",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 10,
+"hi": 10,
+"text": "zombies",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "0AnD03oWnAguNhLC",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Grants infravision to 60 feet (as the DMG ring of infravision).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 4 (in the corpse&#x27;s jaws)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ring of Infravision",
+"_id": "eswMbIb7ID3P2XNE",
+"folder": "Items"
+},
+{
+"name": "Potion of Healing (Fyndax)",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "200",
+"gpValue": "400",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Cures 1-8.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 13 (flask H)</p><p>Restores 4-10 (2d4 + 2) hit points of damage, but only if the whole potion is drunk at once (in one round). (Cf. extra-healing.)</p><p class=\"item-ref\">Experience points 200 · Sale value 400 gp · DMG A, UA III.A</p>",
+"heal": "2d4+2",
+"healTarget": "self",
+"rolls": [],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "0ZRk1o8aD32d3z7O",
+"folder": "Items"
+},
+{
+"name": "Potion of Giant Strength",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "500-750",
+"gpValue": "900-1,400",
+"category": "potion",
+"usable": "F",
+"description": "<ul><li>Hidden in a basket of dried beef.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 13 (hidden in the beef)</p><p>The drinker gains great strength and a damage bonus on hits with any hand-held or thrown weapon, and can hurl rocks. Roll d20 for the kind of giant strength gained:</p><table class=\"book-table\"><tr><th>d20</th><th>Strength equivalent</th><th>Weight allowance</th><th>Damage bonus</th><th>Rock range</th><th>Rock damage</th><th>Bend bars/lift gates</th></tr><tr><td>1-6</td><td>Hill Giant</td><td>+ 4,500</td><td>+ 7</td><td>8”</td><td>1-6</td><td>50%</td></tr><tr><td>7-10</td><td>Stone Giant</td><td>+ 5,000</td><td>+ 8</td><td>16”</td><td>1-12</td><td>60%</td></tr><tr><td>11-14</td><td>Frost Giant</td><td>+ 6,000</td><td>+ 9</td><td>10”</td><td>1-8</td><td>70%</td></tr><tr><td>15-17</td><td>Fire Giant</td><td>+ 7,500</td><td>+10</td><td>12”</td><td>1-8</td><td>80%</td></tr><tr><td>18-19</td><td>Cloud Giant</td><td>+ 9,000</td><td>+11</td><td>14”</td><td>1-10</td><td>90%</td></tr><tr><td>20</td><td>Storm Giant</td><td>+ 12,000</td><td>+12</td><td>16”</td><td>1-12</td><td>100%</td></tr></table><p>Compare these with the character strength ability table and with the girdle of giant strength; the potion does not give the same powers as a girdle. Only fighters can use it.</p><p class=\"item-ref\">Experience points 500-750 · Sale value 900-1,400 gp · DMG A, UA III.A</p>",
+"rolls": [
+{
+"label": "Duration (DMG: potions last 4 turns plus 1-4 unless stated)",
+"kind": "dur",
+"formula": "1d4+4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Hurled rock",
+"kind": "dmg",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [
+{
+"label": "Hill",
+"formula": "1d6",
+"rows": []
+},
+{
+"label": "Stone",
+"formula": "1d12",
+"rows": []
+},
+{
+"label": "Frost",
+"formula": "1d8",
+"rows": []
+},
+{
+"label": "Fire",
+"formula": "1d8",
+"rows": []
+},
+{
+"label": "Cloud",
+"formula": "1d10",
+"rows": []
+},
+{
+"label": "Storm",
+"formula": "1d12",
+"rows": []
+}
+],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Kind of giant strength",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d20",
+"rows": [
+{
+"lo": 1,
+"hi": 6,
+"text": "hill giant (+7 damage)",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 7,
+"hi": 10,
+"text": "stone giant (+8)",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 11,
+"hi": 14,
+"text": "frost giant (+9)",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 15,
+"hi": 17,
+"text": "fire giant (+10)",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 18,
+"hi": 19,
+"text": "cloud giant (+11)",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 20,
+"hi": 20,
+"text": "storm giant (+12)",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "eUyk1eZBlpUF2GEa",
+"folder": "Items"
+},
+{
+"name": "Potion of Levitation",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "250",
+"gpValue": "400",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Hidden in a basket of dried beef.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 13 (hidden in the beef)</p><p>The drinker can levitate much as with the second level magic-user spell of the same name (q.v.), but only himself or herself, up to a maximum of 6,000 g.p. weight, so the drinker might be able to carry another person.</p><p class=\"item-ref\">Experience points 250 · Sale value 400 gp · DMG A, UA III.A</p>",
+"rolls": [
+{
+"label": "Duration (DMG: potions last 4 turns plus 1-4 unless stated)",
+"kind": "dur",
+"formula": "1d4+4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "NzJxVzRtFLKHBD1h",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Five black earthy pellets in a small box. Thrown to the ground, each bursts in a blinding flash: all within 20 feet looking toward the thrower are blinded for two rounds.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 13</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Flash Pellets",
+"_id": "0P3rZv1txAjOD5ko",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A black, rune-covered arrow. It breaks any normal bow that fires it; magic bows save at 10% per plus.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 18c</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Arrow of Bow Breaking",
+"_id": "NBG7cE68IH3xHI4a",
+"folder": "Items"
+},
+{
+"name": "Halberd +1",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d10",
+"l": "2d6",
+"smRange": "1-10",
+"lRange": "2-12"
+},
+"speed": "9",
+"acAdj": [
+0,
+1,
+1,
+1,
+1,
+2,
+2,
+2,
+1,
+1,
+0
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 175.0,
+"weightText": "175",
+"source": "Slave Lords",
+"cost": "9 gp",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"description": "<ul><li>The elite goblin leader&#x27;s halberd.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 18c (elite goblin leader)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "WnekDNqiSKYgpuUk",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A pouch of foul-smelling herbs. The watchworgs at 21 and the kennel worgs at 19 accept the bearer as a friend.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 18c (elite goblins)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Scent Pouch",
+"_id": "AzpMzCNUNLHs2eHi",
+"folder": "Items"
+},
+{
+"name": "Short Sword of Speed +1",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d6",
+"l": "1d8",
+"smRange": "1-6",
+"lRange": "1-8"
+},
+"speed": "3",
+"acAdj": [
+-5,
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+1,
+0,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 35.0,
+"weightText": "35",
+"source": "Slave Lords",
+"cost": "8 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"description": "<ul><li>Two attacks a round, automatic initiative on the first.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 22 (Markessa)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "c6wxY3laYo1vOJFh",
+"folder": "Items"
+},
+{
+"name": "Studded Leather +1 (Missile Protection)",
+"type": "armor",
+"img": "icons/svg/shield.svg",
+"system": {
+"kind": "armor",
+"baseAC": 7,
+"shieldBonus": 0,
+"magic": 1,
+"bulk": "fairly",
+"weight": 200,
+"baseMove": 9,
+"equipped": false,
+"source": "DMG",
+"thiefArmor": "studded",
+"description": "<ul><li>Also protects from normal missiles: immunity to non-magical missiles, -1 per die from magical missiles.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 22 (Markessa)</p><p><strong>How magic armor works:</strong> the DM must know the armor class system well. Earlier forms of the game worked upward from a high base number (9), and the same progression is kept here for continuity and familiarity. A shield is the one common factor, so it counts as +1, 1 class (5%) better than no armor, and is listed before the various armor types so it can be included as a constant (without over-valuing it). Each +1 of armor, of any type, moves the wearer one class better (toward or beyond AC 2 to 1, 0, −1, −2, etc.). So chain mail +1 is chain mail (AC 5) one class better (AC 4), while a shield +1 equals armor class 8, or 2 places better than the armor worn, rather than just 1 (+1 for carrying a shield, +1 for its magical bonus).</p><p>For game purposes all magical armor is virtually weightless, about like normal clothing, so wearers have the base movement of an unarmored man. Magic shields, however, weigh the same as normal shields of the same size. Armor of +3 bonus is made of special meteorite iron steel, +4 of mithral alloyed steel, +5 of adamantite alloyed steel.</p><p>Special items are described below:</p><p><em>Size: DMG says 65% of armor is man-sized, 20% elf-sized, 10% dwarf-sized and 5% gnome or halfling sized.</em></p><p class=\"item-ref\">Experience points 400 · Sale value 2,500 gp · DMG F, UA III.F</p>",
+"xp": "400",
+"gpValue": "2,500",
+"rolls": []
+},
+"_id": "JHVKfkKZKSahInqF",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A pair of artificial claws of adamantite wrapped in linen, worth 2,000 gp.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 22 (locked drawer)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Adamantite Claws",
+"_id": "5LX02Wbc8CQXhUVx",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Smashed on the floor it makes a blue cloud 10 feet in radius that cannot be seen through, stinging the eyes and blinding for a round after leaving it; lasts six rounds.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 22</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Smoke Flask",
+"_id": "OpAboe5Im9ErdNfx",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Three sheets: the slave merchants she deals with; a tally of recently received slaves by description and origin; a crude map of the caravan routes (useful for chapter 7).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 22</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Markessa's Parchments",
+"_id": "L42wjhLu7ZozAdWo",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Contains belladonna: 5% chance of poisoning the drinker; 45% chance to cure lycanthropy if drunk within an hour of contracting it.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 25a (engineer&#x27;s coffer)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Potion of Curing Lycanthropy",
+"_id": "eMDdPM4mdHO1PBnt",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A coin-like amulet. Held in the hand and spoken once a day: all within 20 feet save vs. rods or suffer wracking pain for 2-8 rounds (-4 to hit, AC one class worse). Kept in a jar of altered ochre jelly (see 25g).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 25g (mahogany case)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Amulet of Power Word, Pain",
+"_id": "nUoVcjIFRJD5Wa3G",
+"folder": "Items"
+},
+{
+"name": "Potion of Longevity",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "500",
+"gpValue": "1,000",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Wizard locked coffer.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 25g (coffer 2)</p><p>Reduces the character’s game age by 1-12 years and restores youth and vigor. But each time one is drunk there is a 1% cumulative chance that it instead reverses all the age reduction from longevity potions drunk before. It is also useful against magical or monster aging attacks. The whole potion must be drunk to work.</p><p class=\"item-ref\">Experience points 500 · Sale value 1,000 gp · DMG A, UA III.A</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "L4P8VYupp63EV5bG",
+"folder": "Items"
+},
+{
+"name": "Philter of Love",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "200",
+"gpValue": "300",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Wizard locked coffer.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 25g (coffer 2)</p><p>The drinker becomes charmed (cf. charm spells) by the first creature seen after drinking, or actually falls in love and is charmed if that creature is of similar race and the opposite sex. The charm wears off in 4 + 1-4 turns, but the infatuation lasts until dispel magic is cast on the drinker.</p><p class=\"item-ref\">Experience points 200 · Sale value 300 gp · DMG A, UA III.A</p>",
+"rolls": [
+{
+"label": "Charm wears off (turns)",
+"kind": "dur",
+"formula": "1d4+4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "MeDqUgkeYDdJQtb6",
+"folder": "Items"
+},
+{
+"name": "Ring of Water Walking",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000",
+"gpValue": "5,000",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Wizard locked coffer.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 25g (coffer 2); Kermail</p><p>The wearer can walk on any liquid without sinking, including mud, quicksand, oil, running water and even snow, at his or her normal movement rate. The feet do not actually touch liquid or water being walked on (though oval prints about 1½’ long and 1 inch deep per 100 pounds of the walker’s weight show in hardening mud or set snow). It supports up to 1,200 pounds.</p><p class=\"item-ref\">Experience points 1,000 · Sale value 5,000 gp · DMG C, UA III.C</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "hpWZrpULfcpzm0Ex",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Electrum amulet: protection from good for three turns once a day on its command word. Stuck to the floor until someone enters the pentagram.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 34 (pentagram)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Amulet of Protection from Good",
+"_id": "gCth00dqhWpBwoFF",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Contains lightning bolt. The first page is trapped with explosive runes. Her first and second level books (magic missile, protection from good, shocking grasp; scare, wizard lock, darkness 15&#x27; radius) are behind the safe panel in 35.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 34</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Markessa's Third Level Spellbook",
+"_id": "PUGBVfKkVOBucBQP",
+"folder": "Items"
+},
+{
+"name": "Wand of Magic Missiles",
+"type": "magic",
+"img": "icons/svg/lightning.svg",
+"system": {
+"source": "DMG",
+"xp": "4,000",
+"gpValue": "35,000",
+"category": "wand",
+"usable": "any",
+"description": "<ul><li>Markessa&#x27;s has 12 charges.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 35 (12 charges); Captain of the Gate (15)</p><p>Fires magic missiles like the first level magic-user spell, each doing 2-5 hit points of damage. It works like the spell, always hitting when used by a magic-user; anyone else needs a “to hit” roll. Each missile takes 3 segments and costs 1 charge, up to 2 per round. It can be recharged.</p><p class=\"item-ref\">Experience points 4,000 · Sale value 35,000 gp · DMG D, UA III.D.2</p>",
+"charges": {
+"value": 0,
+"max": 0
+},
+"rolls": [
+{
+"label": "Charges when found",
+"kind": "num",
+"formula": "101-1d20",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "100 charges minus d20−1 (DMG p.132).",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Magic missile",
+"kind": "dmg",
+"formula": "1d4+1",
+"save": "",
+"each": "",
+"fn": "Missile",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 30,
+"weightRef": "DMG p.225 wand, leather case (bone case 60, box 80)"
+},
+"_id": "W26gnxqqn1Z66QOM",
+"folder": "Items"
+},
+{
+"name": "Dust of Disappearance",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "2,000",
+"gpValue": "8,000",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>One use each.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 35 (a pinch); catacombs 5d (one use)</p><p>Looks exactly like dust of appearance and is usually stored in the same way and amounts. Anything it touches bends and reflects light of every kind (infra-red and ultra-violet included) so as to become invisible to sight and almost every other normal means of detection, and even to magic such as detect invisibility, but not to dust of appearance. The invisibility lasts 2 to 20 turns, or 11-20 if the dust is carefully sprinkled on an object.</p><p>A creature can attack while invisible this way, always gaining surprise if the opponent cannot detect invisible things, and always with an armor class 4 places better while the invisibility lasts. Unlike the invisibility spell, attacking does not end it.</p><p class=\"item-ref\">Experience points 2,000 · Sale value 8,000 gp · DMG E2, UA III.E.2</p>",
+"rolls": [
+{
+"label": "Invisibility (turns)",
+"kind": "dur",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [
+{
+"label": "Thrown",
+"formula": "2d10",
+"rows": []
+},
+{
+"label": "Carefully sprinkled on an object",
+"formula": "1d10+10",
+"rows": []
+}
+],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "dm",
+"weight": 5,
+"weightRef": ""
+},
+"_id": "b9GVWQdNtNJuHM2E",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A stickpin with a leering gargoyle face and ruby eyes (75 gp). Pressing the head forms a drop of very toxic poison at the tip: save vs. poison at -4 or die if pricked.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Dungeon 35 (safe)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Poison Stickpin",
+"_id": "pDIsjvn54iy34knV",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>&#x27;It is agreed that old Klim has grown soft-hearted. I shall look forward to having you sit on the Inner Council with me. There will soon be many openings. It is imperative that the operations fail at the hands of the outsiders. Others will be blamed. I must be able to move the base as I choose.&#x27;</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 6.1 (planted at the stockade)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Klim's Planted Note",
+"_id": "83zBbURpHhyqANpv",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Two sheets glued over a third: a map of the guardroom with the southernmost hallway on the west wall marked X.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Caves 2 (gnoll leader)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Hidden Cave Map",
+"_id": "7W0e4gglGlF9g4ep",
+"folder": "Items"
+},
+{
+"name": "Ring of Free Action",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000",
+"gpValue": "5,000",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>Lets its wearer move through the white goo of area 5 easily.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Caves 4 (fourth gnoll)</p><p>The wearer moves and attacks freely and normally even when attacked by web, hold or slow spells, or under water. The spells have no effect; under water the wearer moves at normal (surface) speed and does full damage even with cutting weapons such as axes and scimitars and smashing weapons such as flails, hammers and maces, as long as the weapon is held rather than thrown. It does not allow breathing water without other magic.</p><p class=\"item-ref\">Experience points 1,000 · Sale value 5,000 gp · DMG C, UA III.C</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "d7wZJH48gIGLbufk",
+"folder": "Items"
+},
+{
+"name": "Sword of Lyons",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d6",
+"l": "1d8",
+"smRange": "1-6",
+"lRange": "1-8"
+},
+"speed": "3",
+"acAdj": [
+-5,
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+1,
+0,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 35.0,
+"weightText": "35",
+"source": "Slave Lords",
+"cost": "8 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"description": "<ul><li>Legendary invisible short sword +1 (CG). While sheathed its wearer is invisible (as the spell) until he attacks; drawn, the invisibility ends but the blade stays invisible. Dumped here by the slave lords.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Caves 5 (in the white goo)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "bIQjZKK2bo2tOTk3",
+"folder": "Items"
+},
+{
+"name": "Gem of Seeing",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "2,000",
+"gpValue": "25,000",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>One of five polished red garnets; noticed only by looking through it or detect magic.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Caves 7 (inside the storoper)</p><p>A finely cut and polished stone, normally indistinguishable from an ordinary jewel, though detect magic reveals its dweomer. Looking through it reveals all hidden, illusory, invisible, astral, ethereal or out of phase things within viewing range. It is slow, tedious work: range is 30” for a quick scan looking only for large, obvious objects, or 10” to see small things; a quick scan of a 200’ square area takes 1 round, a careful look at a 100’ square area 2 rounds. Each time it is used there is a 5% chance the viewer sees a hallucination, sees something that is not there, or sees through something real as if it were an illusion.</p><p class=\"item-ref\">Experience points 2,000 · Sale value 25,000 gp · DMG E3, UA III.E.3</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 gem 1-5 (midpoint)"
+},
+"_id": "XKFXYnZshrMpl8pk",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Bracers of defense, AC 4.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Caves 9 (Wimpell Frump)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Bracers of Defense AC 4",
+"_id": "SaWSJ09iXVwWwq0N",
+"folder": "Items"
+},
+{
+"name": "Dagger +2",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "both",
+"damage": {
+"sm": "1d4",
+"l": "1d3",
+"smRange": "1-4",
+"lRange": "1-3"
+},
+"speed": "2",
+"acAdj": [
+-4,
+-4,
+-3,
+-3,
+-2,
+-2,
+0,
+0,
+1,
+1,
+3
+],
+"missile": {
+"rate": "2",
+"short": 1,
+"medium": 2,
+"long": 3,
+"acAdj": [
+-7,
+-6,
+-5,
+-4,
+-3,
+-2,
+-1,
+-1,
+0,
+0,
+1
+]
+},
+"weight": 10.0,
+"weightText": "10",
+"source": "Slave Lords",
+"cost": "2 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 2,
+"dmg": 2,
+"vs": []
+},
+"description": "<ul><li>Wimpell&#x27;s dagger.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Caves 9 (Wimpell Frump)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "Ke7Ig8EfHqCcO93y",
+"folder": "Items"
+},
+{
+"name": "Luck Blade",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d12",
+"smRange": "1-8",
+"lRange": "1-12"
+},
+"speed": "5",
+"acAdj": [
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+0,
+0,
+1,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 60.0,
+"weightText": "60",
+"source": "DMG",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"proficient": true,
+"equipped": false,
+"description": "<ul><li>Carried by the half-orc captain of the checkpoint.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 7.1 (captain of the gate)</p><p>Gives its owner +1 on all saving throws, and holds 2-5 wishes (d4 +1); the DM must keep a secret note of the number and their use.</p><p><em>The tables make most magic swords long swords (DMG: 70% long, 20% broad, 5% short, 4% bastard, 1% two-handed; UA: 65% long, 20% broad, 5% falchion, 5% short, 4% bastard, 1% two-handed). Change the base weapon if another type is rolled.</em></p><p class=\"item-ref\">Experience points 1,000 · Sale value 5,000 gp · DMG G, UA III.G</p>",
+"xp": "1,000",
+"gpValue": "5,000",
+"rolls": [
+{
+"label": "Wishes",
+"kind": "num",
+"formula": "1d4+1",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+]
+},
+"_id": "OYe0Fo2X8tWIWDPn",
+"folder": "Items"
+},
+{
+"name": "Mace of Disruption",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d6+1",
+"l": "1d6",
+"smRange": "2-7",
+"lRange": "1-6"
+},
+"speed": "7",
+"acAdj": [
+2,
+2,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+-1
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 100.0,
+"weightText": "100",
+"source": "DMG",
+"magic": {
+"hit": 1,
+"dmg": 1,
+"vs": []
+},
+"proficient": true,
+"equipped": false,
+"description": "<ul><li>Carried by the half-orc captain of the checkpoint.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 7.1 (captain of the gate)</p><p>Looks like a +1 mace, but is neutral good, and any evil character touching it takes 5-20 points of damage from its powerful enchantments. When it strikes any undead or evil creature from one of the lower planes, it works like a cleric turning undead (see ATTACK MATRICES): the creature rolls on matrix III., MATRIX FOR CLERICS AFFECTING UNDEAD, as if the wielder were 12th level, and if the roll is equal to or below the number shown, it is disrupted and destroyed. So skeletons, zombies, ghouls, shadows and wights are instantly blasted out of existence, as are ghasts and even wraiths. Mummies have only a 20% chance of saving, spectres 35%, vampires 50%, ghosts 65%, liches 80%, and other affected evil creatures 95%. Even if they save, the mace does double damage to such opponents (2 × bonus and 2 × dice).</p><p><em>The table does not say footman’s or horseman’s; footman’s mace statistics are used.</em></p><p class=\"item-ref\">Experience points 1,750 · Sale value 17,500 gp · DMG H, UA III.H</p>",
+"xp": "1,750",
+"gpValue": "17,500",
+"rolls": [
+{
+"label": "Evil character touching it",
+"kind": "dmg",
+"formula": "5d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+]
+},
+"_id": "jGBbaWVGGtqTyEp6",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Passes identifying three privileged guests and 12 bodyguards, good for entry to Suderham.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 7.2 Slave buyers&#x27; caravan</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Buyers' Passes",
+"_id": "LF5TwPZSTcDXyDPD",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>From a nearby fief, good only for the purchase of slaves.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 7.2 Slave buyers&#x27; caravan</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Letter of Credit",
+"_id": "SXimM07VtAz97riZ",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A roughly carved ivory horse&#x27;s head like a chess knight: a pointer to the Sign of the White Knight (14).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Suderham 1 (the beggar)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ivory Knight",
+"_id": "mT2GDc6yRrI7dzKp",
+"folder": "Items"
+},
+{
+"name": "Ring of Regeneration",
+"type": "magic",
+"img": "icons/svg/circle.svg",
+"system": {
+"source": "DMG",
+"xp": "5,000",
+"gpValue": "40,000",
+"category": "ring",
+"usable": "",
+"description": "<ul><li>An ordinary-looking ring that slipped past the slave lords&#x27; magic scan.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Suderham 32 (treasury)</p><p>There are 2 kinds; roll percentile dice: 01-90 = ring of regeneration, 91-00 = vampiric regeneration ring. In either case, the wearer’s hit points can never go above the total first rolled.</p><p><strong>Regeneration:</strong> restores 1 hit point of damage per turn, and eventually regrows lost limbs or organs too. It even brings the wearer back from death (but if poison was the cause, the saving throw must be made or the wearer dies again from the poison still in his or her system). Only total destruction of all living tissue by fire, acid or similar means prevents regeneration. It must be worn; taking it off stops the process.</p><p><strong>Vampiric regeneration</strong> (rare): the wearer immediately gains one-half of the damage he or she does to opponents in hand-to-hand combat (melee, not missiles or spells), fractions dropped. It gives no other regeneration and does not restore life, limbs or organs.</p><p class=\"item-ref\">Experience points 5,000 · Sale value 40,000 gp · DMG C, UA III.C</p>",
+"rolls": [
+{
+"label": "Kind",
+"kind": "table",
+"formula": "",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "1d100",
+"rows": [
+{
+"lo": 1,
+"hi": 90,
+"text": "ring of regeneration",
+"formula": "",
+"kind": ""
+},
+{
+"lo": 91,
+"hi": 100,
+"text": "vampiric regeneration ring",
+"formula": "",
+"kind": ""
+}
+]
+}
+}
+],
+"weightSource": "derived",
+"weight": 3,
+"weightRef": "DMG p.225 jewelry, small 1-5 (midpoint)"
+},
+"_id": "JnLOLnn7CAJ8SjXL",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Intricate gold and platinum necklace set with five rubies, worth 8,000 gp.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, 7.4 The Victim (rakshasa)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Vedic Necklace",
+"_id": "xCds41fUfDop5kQZ",
+"folder": "Items"
+},
+{
+"name": "Battle Axe +2",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d8",
+"smRange": "1-8",
+"lRange": "1-8"
+},
+"speed": "7",
+"acAdj": [
+-5,
+-4,
+-3,
+-2,
+-1,
+-1,
+0,
+0,
+1,
+1,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 75.0,
+"weightText": "75",
+"source": "Slave Lords",
+"cost": "5 gp",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 2,
+"dmg": 2,
+"vs": []
+},
+"description": "<ul><li>So heavy only Strength 16 or better can wield it.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Catacombs 5c (minotaur)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "vrEWbLdAuJSwLKMl",
+"folder": "Items"
+},
+{
+"name": "Long Sword +3",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d12",
+"smRange": "1-8",
+"lRange": "1-12"
+},
+"speed": "5",
+"acAdj": [
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+0,
+0,
+1,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 60.0,
+"weightText": "60",
+"source": "Slave Lords",
+"cost": "15 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 3,
+"dmg": 3,
+"vs": []
+},
+"description": "<ul><li>Recovered from the gelatinous cube pit.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Catacombs 6 (under the cube)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "V2xTLxRRtUFFunuA",
+"folder": "Items"
+},
+{
+"name": "Chain Mail +1",
+"type": "armor",
+"img": "icons/svg/shield.svg",
+"system": {
+"kind": "armor",
+"baseAC": 5,
+"shieldBonus": 0,
+"magic": 1,
+"bulk": "fairly",
+"weight": 300,
+"baseMove": 9,
+"equipped": false,
+"source": "DMG",
+"thiefArmor": "chain",
+"description": "<ul><li>Recovered from the gelatinous cube pit.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Catacombs 6 (under the cube)</p><p><strong>How magic armor works:</strong> the DM must know the armor class system well. Earlier forms of the game worked upward from a high base number (9), and the same progression is kept here for continuity and familiarity. A shield is the one common factor, so it counts as +1, 1 class (5%) better than no armor, and is listed before the various armor types so it can be included as a constant (without over-valuing it). Each +1 of armor, of any type, moves the wearer one class better (toward or beyond AC 2 to 1, 0, −1, −2, etc.). So chain mail +1 is chain mail (AC 5) one class better (AC 4), while a shield +1 equals armor class 8, or 2 places better than the armor worn, rather than just 1 (+1 for carrying a shield, +1 for its magical bonus).</p><p>For game purposes all magical armor is virtually weightless, about like normal clothing, so wearers have the base movement of an unarmored man. Magic shields, however, weigh the same as normal shields of the same size. Armor of +3 bonus is made of special meteorite iron steel, +4 of mithral alloyed steel, +5 of adamantite alloyed steel.</p><p>Special items are described below:</p><p><em>Size: DMG says 65% of armor is man-sized, 20% elf-sized, 10% dwarf-sized and 5% gnome or halfling sized.</em></p><p class=\"item-ref\">Experience points 600 · Sale value 3,500 gp · DMG F, UA III.F</p>",
+"xp": "600",
+"gpValue": "3,500",
+"rolls": []
+},
+"_id": "nGYixY12a7d17zWb",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A dusty rose crystal prism: orbits the first character to toss it into the air, giving +1 to armor class and saving throws.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Catacombs 6 (under the cube)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ioun Stone (Dusty Rose Prism)",
+"_id": "AiZoMhX05ipXpMqz",
+"folder": "Items"
+},
+{
+"name": "Potion of Extra-Healing",
+"type": "magic",
+"img": "icons/svg/acid.svg",
+"system": {
+"source": "DMG",
+"xp": "400",
+"gpValue": "800",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Several appear in the adventure.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Catacombs 7b; myconid king; labyrinth ant queen</p><p>Restores 6-27 (3d8 + 3) hit points of damage when the whole potion is drunk, or 1-8 hit points for each one-third of the potion.</p><p class=\"item-ref\">Experience points 400 · Sale value 800 gp · DMG A, UA III.A</p>",
+"heal": "3d8+3",
+"healThird": "1d8",
+"healTarget": "self",
+"charges": {
+"value": 3,
+"max": 3
+},
+"rolls": [],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 potion bottles"
+},
+"_id": "EUZomI1egya9qXvs",
+"folder": "Items"
+},
+{
+"name": "Sword +2",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d12",
+"smRange": "1-8",
+"lRange": "1-12"
+},
+"speed": "5",
+"acAdj": [
+-4,
+-3,
+-2,
+-1,
+0,
+0,
+0,
+0,
+0,
+1,
+2
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 60.0,
+"weightText": "60",
+"source": "Slave Lords",
+"cost": "15 gp (with scabbard)",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 2,
+"dmg": 2,
+"vs": []
+},
+"description": "<ul><li>Found in the shambling mound&#x27;s lair. Type not stated: shown as a long sword.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Catacombs 7b</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "t1N9fWqG35tjpEWy",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "",
+"description": "<ul><li>Cloth tube with a wooden ring at each end (holds one breath of air, two if pitched). Scroll A (illusionist, 7th level): audible glamer, dancing lights, wall of fog, invisibility. Scroll B: spider climb, feign death, dig. Scroll C: affect normal fires, light, jump, and read magic permanently written in common magic-user script (does not vanish when read).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 1</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Cloth Scroll Tube",
+"_id": "9F75VY5JeaEBlvOi",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>&#x27;We have all been deceived. This is the best I could do to help. May your gods be with you. If you escape, seek your revenge on the one who lured you here. Seek out the Water Dragon, at the Suderham docks. Edralve.&#x27;</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 1 (in the scroll tube)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Edralve's Note",
+"_id": "MgAH5s2p8ii7Mfcb",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>35% per successful hit of snapping off at the hilt. Struck on flint it makes sparks.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 4</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Rusty Dagger",
+"_id": "A0OstJ6Uvp0UWCc4",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A skin of flammable fish oil (six gallons at 6B, three at 6C).</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 6B, 6C</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Fish Oil Skin",
+"_id": "uTGcbOeMrbPE9Nnb",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Flint strikes sparks from iron or steel. Bone knives and shell scrapers are stored with it.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 6C</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Flint Knife",
+"_id": "Y68RBpYhSXEPx8Bf",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>The kobolds&#x27; sacred relic, an ordinary but very old short sword.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 6E (Klobt-a-lozn)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ancient Short Sword",
+"_id": "NsJ2GIrI8p94ij3d",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Sharpened by long use; functions as a dagger.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 8 (ant worker)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Sharpened Iron Spike",
+"_id": "bRw1MrdKYgQ04s6i",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A bridge of dried giant ant husks, 300 pounds, holds 300 pounds; splits into 9- and 11-foot sections.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 8</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ant Bridge",
+"_id": "yjaBH6bg3F7f1GNy",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>An emptied, sealed tube worm tube carries two extra breaths of air for a swimmer.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 10B</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Tube Worm Air Tube",
+"_id": "O3eoSGnN7g6Wamgu",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Mobile glowing fungus: one lights a 10-foot radius, two 20 feet, three or more 30 feet. Set down, it walks away.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 11</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Glow-Fungus",
+"_id": "CnNGBPJe0qExL1xz",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Sharp-edged stone: 1-4 thrown (10/20/30 feet) or as a bludgeon; usable to break more chunks off.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 11</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Stalactite Chunk",
+"_id": "18x29KtOnyJovMtA",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A sharpened mussel-like shell: dagger at -2, 1-4, 35% chance of breaking on each hit.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 12</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Sharpened Shell",
+"_id": "O2hzDngqIJNigq84",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A pound burns three hours with a 40-foot light, very hot, but needs a full fire to light.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 13B</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Coal",
+"_id": "avQjpurNIUwobYgW",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Glows 1-6 days in a 10-foot radius once removed; three per beetle.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 15</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Fire Beetle Gland",
+"_id": "gdw3SOmDngCAQgng",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Light, fairly strong giant mushroom trunks; need crude tools to hack apart. Stackable to reach the chimney at 19.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 15</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Mushroom Log",
+"_id": "gRZ92Mb4iAK2FcYX",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>Potions made by fungal alchemy in giant ant head bottles: extra-healing, growth, healing, invisibility, speed and water breathing.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 16D (behind the royal chamber)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Myconid Potions",
+"_id": "m8w5jnTuCbn2dRaD",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A 20-foot severed roper strand: strong rope holding 400 pounds.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Labyrinth 17</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Roper Strand",
+"_id": "9mIhlaWGtbUwc2f3",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A crystal monocle with a permanent read magic.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Island G</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Monocle of Read Magic",
+"_id": "6WsKIAKVT1mLhi8h",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "",
+"description": "<ul><li>Clerical scroll (7th level): cure serious wounds, cure light wounds x3.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Island G</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Scroll of Cure Spells",
+"_id": "iYU7n90nngP9QLp5",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "scroll",
+"usable": "",
+"description": "<ul><li>Magic-user scroll (7th level): sleep, invisibility, strength, dispel magic, hold person.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Island G</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Scroll of Five Spells",
+"_id": "rqdtKFzWbqKvawbO",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Worth 4,000 gp.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Island H (Stalman Klim)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Jeweled Idol of the Earth Dragon",
+"_id": "gD9CvkfDA0Andwdl",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A scroll listing all the slave lords&#x27; agents among the lords of the Gearnat area, and an order, signed by Edralve, to assassinate all the adventurers&#x27; relatives who can be found.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Island H (Theg Narlot)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Agent List and Assassination Order",
+"_id": "SwyQwnTPZCRDbEg4",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Slave Lords",
+"xp": "",
+"gpValue": "",
+"category": "potion",
+"usable": "",
+"description": "<ul><li>The vial of medicine for Dame Gold&#x27;s brother, still unopened and potent.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, Island H (the Water Dragon&#x27;s hold)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Dame Gold's Medicine",
+"_id": "ROQ7Qv22gtUlpEQ5",
+"folder": "Items"
+},
+{
+"name": "Staff of Power",
+"type": "magic",
+"img": "icons/svg/lightning.svg",
+"system": {
+"source": "DMG",
+"xp": "12,000",
+"gpValue": "60,000",
+"category": "staff",
+"usable": "M",
+"description": "<ul><li>3 charges.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, The Slave Lords (Ajakstu)</p><p>A very potent staff with offensive and defensive powers.</p><ul><li><strong>1 charge each:</strong> continual light; magic missile or lightning bolt; darkness, 5’ radius; ray of enfeeblement; levitation; cone of cold or fireball.</li><li><strong>2 charges each:</strong> shield, 5’ radius; globe of invulnerability; paralyzation (a ray from the end of the staff in a cone 4” long and 2” wide at its base).</li></ul><p>The wielder gains +2 on armor class and saving throws. The staff strikes as a +2 magic weapon doing 3-8 hit points of damage; spending 1 charge doubles the damage, but 2 charges do not triple it.</p><p>It can be broken for a retributive strike (cf. staff of the magi). It can be recharged. The DM may choose the alternate powers shown (“or”) by random roll.</p><p class=\"item-ref\">Experience points 12,000 · Sale value 60,000 gp · DMG D, UA III.D</p>",
+"charges": {
+"value": 0,
+"max": 0
+},
+"rolls": [
+{
+"label": "Charges when found",
+"kind": "num",
+"formula": "26-1d6",
+"save": "",
+"each": "",
+"fn": "Determine type (when found)",
+"charges": 0,
+"note": "25 charges minus d6−1 (DMG p.132).",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Strike",
+"kind": "dmg",
+"formula": "1d6+2",
+"save": "",
+"each": "",
+"fn": "Strike",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Strike with 1 charge (double)",
+"kind": "dmg",
+"formula": "(1d6+2)*2",
+"save": "",
+"each": "",
+"fn": "Strike, 1 charge",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Magic missile (8th level, per missile)",
+"kind": "dmg",
+"formula": "1d4+1",
+"save": "",
+"each": "4",
+"fn": "Magic missile",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Lightning bolt",
+"kind": "dmg",
+"formula": "8d6",
+"save": "half",
+"each": "",
+"fn": "Lightning bolt",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Fireball",
+"kind": "dmg",
+"formula": "8d6",
+"save": "half",
+"each": "",
+"fn": "Fireball",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Cone of cold (8th level)",
+"kind": "dmg",
+"formula": "8d4+8",
+"save": "half",
+"each": "",
+"fn": "Cone of cold",
+"charges": 1,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Retributive strike (8, 6 or 4 × spell levels)",
+"kind": "dmg",
+"formula": "",
+"save": "half",
+"each": "",
+"fn": "Retributive strike",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "Spell levels of energy in the staff",
+"choices": [
+{
+"label": "Within 1\"",
+"formula": "8*@X",
+"rows": []
+},
+{
+"label": "1\" to 2\"",
+"formula": "6*@X",
+"rows": []
+},
+{
+"label": "2\" to 3\"",
+"formula": "4*@X",
+"rows": []
+}
+],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"weightSource": "derived",
+"weight": 100,
+"weightRef": "DMG p.225 staff"
+},
+"_id": "eDLApoQwlPOwyHWO",
+"folder": "Items"
+},
+{
+"name": "Crystal Ball with Clairaudience",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000**",
+"gpValue": "5,000**",
+"category": "misc",
+"usable": "M",
+"description": "<ul><li>With clairaudience.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, The Slave Lords (Ajakstu)</p><p>The most common scrying device, a crystal sphere about ½’ across. A magic-user can use it to see over almost any distance, or into other planes. The user must know the subject to be viewed, through personal acquaintance, owning something of the subject’s, having a likeness, or gathered information. Knowledge, not distance, decides success:</p><table class=\"book-table\"><tr><th>Subject is</th><th>Chance of locating*</th></tr><tr><td>Personally well known</td><td>100%</td></tr><tr><td>Personally known slightly</td><td>85%</td></tr><tr><td>Pictured</td><td>50%</td></tr><tr><td>Part of in possession</td><td>50%</td></tr><tr><td>Garment in possession</td><td>25%</td></tr><tr><td>Well informed of</td><td>25%</td></tr><tr><td>Slightly informed of</td><td>20%</td></tr><tr><td>On another plane</td><td>−25%</td></tr></table><p>The chance of locating also sets how long, and how often, the subject can be viewed:</p><table class=\"book-table\"><tr><th>Chance of locating*</th><th>Viewing period and frequency</th></tr><tr><td>100% or more</td><td>1 hour, 3 times/day</td></tr><tr><td>99% to 90%</td><td>½ hour, 3 times/day</td></tr><tr><td>89% to 75%</td><td>½ hour, 2 times/day</td></tr><tr><td>74% to 50%</td><td>½ hour, 1 time/day</td></tr><tr><td>49% to 25%</td><td>¼ hour, 1 time/day</td></tr><tr><td>24% or less</td><td>1/6 hour, 1 time/day</td></tr></table><p>* Unless masked by magic or psionics.</p><p>Viewing longer or more often than this requires a saving throw versus magic each round; failure permanently lowers the character’s intelligence by 1 point and drives him or her insane until healed.</p><p><strong>Spells:</strong> comprehend languages, read magic, infravision and tongues cast on the user can improve his or her viewing. Detect magic and detect evil/good can be cast through the ball, with a 5% chance per level of the magic-user of working correctly.</p><p><strong>Extra powers:</strong> some crystal balls have more; roll on the table below. Their spell function works at 10th level.</p><p class=\"rows\">01-50 crystal ball<br>51-75 crystal ball with clairaudience<br>76-90 crystal ball with ESP<br>91-00 crystal ball with telepathy* * Communication only.</p><p><strong>Noticing the scrying:</strong> only creatures with intelligence 12 or better have a chance. The base chance depends on class: fighter 2%, thief 6%, paladin 6%, assassin 5%, ranger 4%, monk 1%, bard 3%. Each point of intelligence above 12 adds a further cumulative chance, growing arithmetically from 1%: 1%, 3%, 6%, 10%, 15%, 21% at 13, 14, 15, 16, 17 and 18 intelligence. Add 1% per level of experience as well. Treat monsters as the most similar of these. Check each round of scrying; a roll of the percentage or less means the subject knows it is being watched. If a spell user (cleric, druid, magic-user or illusionist) is being watched, use the DETECTION OF INVISIBILITY table on page 60 instead, checking each round.</p><p>Dispel magic makes the crystal ball stop working for 1 day. The various protections against crystal ball viewing just leave it hazy and not working. (The DM may allow scrying devices for clerics and druids; water basins and mirrors are suggested, working as normal crystal balls.)</p><p class=\"item-ref\">Experience points 1,000** · Sale value 5,000** gp · DMG E2, UA III.E.2</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 150,
+"weightRef": "DMG p.225 crystal ball"
+},
+"_id": "XFecLCMxeUTIItE0",
+"folder": "Items"
+},
+{
+"name": "Cloak of Displacement",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "3,000",
+"gpValue": "17,500",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Lamonsten&#x27;s.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, The Slave Lords (Lamonsten)</p><p>Looks like a normal cloak, but when worn it bends and warps light so the wearer seems to be 1’ to 2’ from where he or she really is. Any missile or melee attack aimed at the wearer automatically misses the first time*. After that the cloak gives +2 protection: armor class 2 better, and +2 on saving throws against attacks aimed at the wearer (such as spells, gaze weapons, spitting and breath attacks, etc.).</p><p>75% of these cloaks are sized for humans or elves (people about 5’ to 6’ tall), and 25% for people about 4’ tall (dwarves, gnomes, halflings).</p><p>* This applies to the first attack of each of several opponents only if the later attackers could not see the first displacement miss.</p><p class=\"item-ref\">Experience points 3,000 · Sale value 17,500 gp · DMG E2, UA III.E.2</p>",
+"rolls": [],
+"weightSource": "derived",
+"weight": 25,
+"weightRef": "DMG p.225 robe or cloak, worn"
+},
+"_id": "mApGtklfhIBO3ZXZ",
+"folder": "Items"
+},
+{
+"name": "Gauntlets of Swimming and Climbing",
+"type": "magic",
+"img": "icons/svg/aura.svg",
+"system": {
+"source": "DMG",
+"xp": "1,000",
+"gpValue": "10,000",
+"category": "misc",
+"usable": "C,F,T",
+"description": "<ul><li>Ketta&#x27;s.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, The Slave Lords (Slippery Ketta)</p><p>Look like normal lightweight gloves (though they radiate magic if detected), sized for large (human) or small (halfling) hands. The wearer can swim as fast as a triton (15”) under water and as fast as a merman (18”) on the surface, though they do not allow breathing water. They also give a very strong grip for climbing vertical or nearly vertical surfaces, up or down, with a 95% chance of not slipping and falling, or 99.5% for a thief.</p><p class=\"item-ref\">Experience points 1,000 · Sale value 10,000 gp · DMG E3, UA III.E.3</p>",
+"rolls": [],
+"weightSource": "dm",
+"weight": 10,
+"weightRef": ""
+},
+"_id": "Fl9tV9ukQGW8WgEX",
+"folder": "Items"
+},
+{
+"name": "Scimitar +2",
+"type": "weapon",
+"img": "icons/svg/sword.svg",
+"system": {
+"attackType": "melee",
+"damage": {
+"sm": "1d8",
+"l": "1d8",
+"smRange": "1-8",
+"lRange": "1-8"
+},
+"speed": "4",
+"acAdj": [
+-4,
+-3,
+-3,
+-2,
+-2,
+-1,
+0,
+0,
+1,
+1,
+3
+],
+"missile": {
+"rate": "",
+"short": null,
+"medium": null,
+"long": null,
+"acAdj": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"weight": 40.0,
+"weightText": "40",
+"source": "Slave Lords",
+"cost": "15 gp",
+"costRef": "PHB p.35",
+"magic": {
+"hit": 2,
+"dmg": 2,
+"vs": []
+},
+"description": "<ul><li>Eanwulf&#x27;s.</li></ul><p class=\"item-ref\">Scourge of the Slave Lords, The Slave Lords (Eanwulf)</p>",
+"rolls": [],
+"equipped": false
+},
+"_id": "7DNXMjsm057ZjVGL",
+"folder": "Items"
+}
+]

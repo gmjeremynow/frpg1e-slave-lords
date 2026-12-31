@@ -1,0 +1,2420 @@
+[
+{
+"_id": "USXqQS3upVHqSWIW",
+"name": "Slave Lords: Ankheg Tunnels",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Roll every 60 feet moved; 30% a round an ankheg appears, 15% a round the treasure is found.</p>",
+"results": [
+{
+"_id": "9xKUBFjb7BfKpTED",
+"type": "text",
+"text": "Straight, no intersections",
+"description": "Straight, no intersections",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "rru0a9zRSZKX6IbF",
+"type": "text",
+"text": "Gradual curve, no intersections",
+"description": "Gradual curve, no intersections",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "12LwsvTvsrEztq5s",
+"type": "text",
+"text": "Y-intersection",
+"description": "Y-intersection",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bn1E0fbrNJJLhy9O",
+"type": "text",
+"text": "Straight with a 20-foot-deep shaft in the floor to other tunnels",
+"description": "Straight with a 20-foot-deep shaft in the floor to other tunnels",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "W1ePuN0VBXDHVqDR",
+"type": "text",
+"text": "Four-way intersection",
+"description": "Four-way intersection",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "JMRI68mDyDYNv2PM",
+"type": "text",
+"text": "Dead end",
+"description": "Dead end",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Y15s4TRTzD0NRruH",
+"type": "text",
+"text": "Gradual curve with Y-intersection",
+"description": "Gradual curve with Y-intersection",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "YVFSTDIaImp9KljH",
+"type": "text",
+"text": "Straight with a 5-foot-wide shaft in the ceiling to other tunnels",
+"description": "Straight with a 5-foot-wide shaft in the ceiling to other tunnels",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "UBflBn1nSFHqSJld",
+"type": "text",
+"text": "T-intersection",
+"description": "T-intersection",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "b1tzp6FwQ9yCr5R0",
+"type": "text",
+"text": "Exit to the surface",
+"description": "Exit to the surface",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "d3bLb177zejxa0ul",
+"name": "Slave Lords: Galley Slaves",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>5% chance any slave spoken to is a captured adventurer of 2nd-5th level with no equipment.</p>",
+"results": [
+{
+"_id": "wbZ2QJHTptEBe4OX",
+"type": "text",
+"text": "Exhausted, spirit broken, speaks only of defeat and hopelessness.",
+"description": "Exhausted, spirit broken, speaks only of defeat and hopelessness.",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KuYSaAHeKT36mcLR",
+"type": "text",
+"text": "Sullen and resentful, always talking of what he will do when he escapes, but never tries.",
+"description": "Sullen and resentful, always talking of what he will do when he escapes, but never tries.",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "EUwN7RRN1q8mJL9b",
+"type": "text",
+"text": "Sad but calm, seems eager to escape but always finds the flaw in any plan; has inwardly given up.",
+"description": "Sad but calm, seems eager to escape but always finds the flaw in any plan; has inwardly given up.",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "FdoadVAUXNUoqqto",
+"type": "text",
+"text": "Sullen and angry, hostile to everyone, but will join any escape attempt, however hopeless.",
+"description": "Sullen and angry, hostile to everyone, but will join any escape attempt, however hopeless.",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "nXuklj8zFXRv33sb",
+"type": "text",
+"text": "Pleasant and almost annoyingly cheerful, keeping up a strong front to buoy himself and others.",
+"description": "Pleasant and almost annoyingly cheerful, keeping up a strong front to buoy himself and others.",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "cTXAvCTLGJfBZVj7",
+"type": "text",
+"text": "A trouble-maker who mouths off to the overseers and tries to get others in trouble or shift blame to them.",
+"description": "A trouble-maker who mouths off to the overseers and tries to get others in trouble or shift blame to them.",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "30nTscjiPnELwrFI",
+"type": "text",
+"text": "A sniveling wretch with no backbone or morals who would love to learn of an escape plot to betray it for a reward.",
+"description": "A sniveling wretch with no backbone or morals who would love to learn of an escape plot to betray it for a reward.",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "IB9YbjwfypfRVFdc",
+"type": "text",
+"text": "A strong-willed survivor who saves his strength, says little and patiently waits for a chance to escape, alone or with company.",
+"description": "A strong-willed survivor who saves his strength, says little and patiently waits for a chance to escape, alone or with company.",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dOseRFTk4LWSX5WZ",
+"type": "text",
+"text": "Deranged; cares little what has happened or will happen, content to be helpful and good at rowing.",
+"description": "Deranged; cares little what has happened or will happen, content to be helpful and good at rowing.",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "NlK8Ba6I5R0dpAtW",
+"type": "text",
+"text": "Hapless but good-hearted, unimaginative but willing to try hard in any escape plan he did not think up.",
+"description": "Hapless but good-hearted, unimaginative but willing to try hard in any escape plan he did not think up.",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "4QpAxEovlqxDPwRQ",
+"name": "Slave Lords: Highport Occupations (Column A)",
+"formula": "1d16",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Type A 1d10, type B 1d10+5, type C 1d6+10. Row alignment reconstructed from a garbled OCR column; check against the printed table.</p>",
+"results": [
+{
+"_id": "e4kz4YacN1hBLc5y",
+"type": "text",
+"text": "Shopkeeper",
+"description": "Shopkeeper",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "aalANMrrOTTB8DRl",
+"type": "text",
+"text": "Hostler",
+"description": "Hostler",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "sqni1CAIrkf4tmxF",
+"type": "text",
+"text": "Stabler",
+"description": "Stabler",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "SVvdGIhAVbSdbFpZ",
+"type": "text",
+"text": "Derelict",
+"description": "Derelict",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "lqLbRGbfvqpN5QwA",
+"type": "text",
+"text": "Craftsman",
+"description": "Craftsman",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DIe5C5txlcsKhEaf",
+"type": "text",
+"text": "Sailor",
+"description": "Sailor",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "t8LffG8LU9vQX1Ps",
+"type": "text",
+"text": "Bodyguard",
+"description": "Bodyguard",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "tykqAsLsjjzJqhYV",
+"type": "text",
+"text": "City guard",
+"description": "City guard",
+"range": [
+8,
+9
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "cIvKO8QBEerQmAok",
+"type": "text",
+"text": "Thug",
+"description": "Thug",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "iZc9aKArKNHUiEpE",
+"type": "text",
+"text": "Temple guard",
+"description": "Temple guard",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "4LqxB4PkF5ytg2W5",
+"type": "text",
+"text": "Tax collector",
+"description": "Tax collector",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Gwrjf3mVEphpP6Go",
+"type": "text",
+"text": "Slaver",
+"description": "Slaver",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "0AVhomITBGgHMEkg",
+"type": "text",
+"text": "Messenger",
+"description": "Messenger",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "iPXjf34jmTVhBzSN",
+"type": "text",
+"text": "Outland warrior",
+"description": "Outland warrior",
+"range": [
+15,
+16
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "UDte9YAcenXRTEQN",
+"name": "Slave Lords: Highport Occupations (Column B)",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Type D 1d20, type E 1d10+10.</p>",
+"results": [
+{
+"_id": "wlJEBS5np2I6ymyQ",
+"type": "text",
+"text": "Tax collector",
+"description": "Tax collector",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dfKBDWVyDT54H3qS",
+"type": "text",
+"text": "City guard",
+"description": "City guard",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "I6OsfoEHCCt9HkQd",
+"type": "text",
+"text": "Marine",
+"description": "Marine",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6c9cV258IlErVjLH",
+"type": "text",
+"text": "City guard",
+"description": "City guard",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "0Za3bWxP537y1Hgq",
+"type": "text",
+"text": "Slaver",
+"description": "Slaver",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "16ZegLBTH5iNWcaw",
+"type": "text",
+"text": "Petty bureaucrat",
+"description": "Petty bureaucrat",
+"range": [
+6,
+7
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AUyMhjeSeOyT3hPO",
+"type": "text",
+"text": "Executioner",
+"description": "Executioner",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dszEeklXORzoSprF",
+"type": "text",
+"text": "Spy",
+"description": "Spy",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fvAPBYHjAbLnZ7zp",
+"type": "text",
+"text": "City guard",
+"description": "City guard",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "qleBskHfhICrNN9N",
+"type": "text",
+"text": "Sergeant of the guard",
+"description": "Sergeant of the guard",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kmHsudlxogNJ43Tj",
+"type": "text",
+"text": "Captain of the guard",
+"description": "Captain of the guard",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QUEu4FQmnmmX1J5v",
+"type": "text",
+"text": "Master craftsman",
+"description": "Master craftsman",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3QODc3oQ25niU4If",
+"type": "text",
+"text": "Councilman",
+"description": "Councilman",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "udpZaDlYPS5DPOaI",
+"type": "text",
+"text": "Slave merchant",
+"description": "Slave merchant",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "5XNGQhZdPts1igW2",
+"type": "text",
+"text": "Ship captain",
+"description": "Ship captain",
+"range": [
+16,
+17
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "7TNEZAihIUGcwMuZ",
+"type": "text",
+"text": "Magistrate",
+"description": "Magistrate",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9dep7Z4nJDk2lELF",
+"type": "text",
+"text": "Engineer",
+"description": "Engineer",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "NxGMMLFPPW5Rd4Ex",
+"type": "text",
+"text": "Minor slave lord (8th level or greater)",
+"description": "Minor slave lord (8th level or greater)",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "PpGibwK1TEI9Ynjy",
+"name": "Slave Lords: Highport NPC Personality",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Type A 1d20, B 1d10+10, C 1d6+14, D and E 2d10.</p>",
+"results": [
+{
+"_id": "OqsaxMjfE9ba88o0",
+"type": "text",
+"text": "Helpful and concerned",
+"description": "Helpful and concerned",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "qVzHq8YtAq8ZGUlZ",
+"type": "text",
+"text": "Honest and open",
+"description": "Honest and open",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "s5OvfqKEqzEB7LPu",
+"type": "text",
+"text": "Cooperative, but unwilling to take risks",
+"description": "Cooperative, but unwilling to take risks",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "qpRJBEyaxmS53Bmr",
+"type": "text",
+"text": "A wheeler-dealer, willing to help only for profit",
+"description": "A wheeler-dealer, willing to help only for profit",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "u4UaNPN9BnmiI4pJ",
+"type": "text",
+"text": "Cringing and nervous, afraid of consequences",
+"description": "Cringing and nervous, afraid of consequences",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "e9Ap4W8eubzoAGXm",
+"type": "text",
+"text": "Moody and sad, fatalistic in outlook",
+"description": "Moody and sad, fatalistic in outlook",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "UxaKzrotLaV4aWKy",
+"type": "text",
+"text": "Outgoing and pleasant but noncommittal",
+"description": "Outgoing and pleasant but noncommittal",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "djJmGnGgqMzDSuC1",
+"type": "text",
+"text": "Petty and vain, impressed by his own power",
+"description": "Petty and vain, impressed by his own power",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "M9LGptP8sH9DAXnE",
+"type": "text",
+"text": "Vengeful and quick-tempered",
+"description": "Vengeful and quick-tempered",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "EGqgtw3GGuaTYMIo",
+"type": "text",
+"text": "Dim-witted",
+"description": "Dim-witted",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "wmsSPaisfckfXoZ6",
+"type": "text",
+"text": "Officious and unadventurous, a great believer in rules",
+"description": "Officious and unadventurous, a great believer in rules",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AL12wBIoXloLyRS6",
+"type": "text",
+"text": "Solitary, dislikes disturbances",
+"description": "Solitary, dislikes disturbances",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "GY4eAUk9klJG4tKS",
+"type": "text",
+"text": "Nervous and jumpy, given to overreacting",
+"description": "Nervous and jumpy, given to overreacting",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "E7SB8YzBNslfWczT",
+"type": "text",
+"text": "Calm, efficient, often using own initiative",
+"description": "Calm, efficient, often using own initiative",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "cuyugx1plhgqXDo5",
+"type": "text",
+"text": "Obedient and unimaginative",
+"description": "Obedient and unimaginative",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3HhpTdmksgMjwqUl",
+"type": "text",
+"text": "Pent-up, outwardly calm but inwardly raging",
+"description": "Pent-up, outwardly calm but inwardly raging",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Gh23e7Rbxjnb7h08",
+"type": "text",
+"text": "Dour, grim, a strong believer in hardship and suffering",
+"description": "Dour, grim, a strong believer in hardship and suffering",
+"range": [
+17,
+17
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bDHuOPo3VICIFAVb",
+"type": "text",
+"text": "Ill-tempered, cruel and vengeful",
+"description": "Ill-tempered, cruel and vengeful",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "d80Yus40Lc0iySFt",
+"type": "text",
+"text": "Unrefined and savage, but not stupid",
+"description": "Unrefined and savage, but not stupid",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QrgOuytqgdl2eI4C",
+"type": "text",
+"text": "Has difficulty suppressing bloodthirsty impulses",
+"description": "Has difficulty suppressing bloodthirsty impulses",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "gwHlhJY6iXoeD8wJ",
+"name": "Slave Lords: Temple Wall Encounters",
+"formula": "1d8",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check 1 in 6 each turn on the walls.</p>",
+"results": [
+{
+"_id": "KsxbMzw79TPJZpU1",
+"type": "text",
+"text": "2-8 ghouls (50% with 1-3 ghasts)",
+"description": "2-8 ghouls (50% with 1-3 ghasts)",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "EBotrnhMp1Bpfhoi",
+"type": "text",
+"text": "2-12 zombies",
+"description": "2-12 zombies",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "D7ZK2xDMyMFxD98a",
+"type": "text",
+"text": "2-12 skeletons",
+"description": "2-12 skeletons",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "FnfIkw6Jw5gODHlE",
+"type": "text",
+"text": "Orcs (special: roll 1d4 for wall guard composition)",
+"description": "Orcs (special: roll 1d4 for wall guard composition)",
+"range": [
+4,
+6
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "s5j32ICmrQ7xbdei",
+"type": "text",
+"text": "1-10 stirges",
+"description": "1-10 stirges",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "An7jASORdxje51Kf",
+"type": "text",
+"text": "1-4 harpies",
+"description": "1-4 harpies",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "SuOqcv57u1YYFzfR",
+"name": "Slave Lords: Temple Ruin Encounters",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check 1 in 6 each turn in the ruins.</p>",
+"results": [
+{
+"_id": "6ENvZFSX8jvLLyfn",
+"type": "text",
+"text": "Orcs (special: 3-18 around a fire, possible slaver, ogres, half-orc leaders)",
+"description": "Orcs (special: 3-18 around a fire, possible slaver, ogres, half-orc leaders)",
+"range": [
+1,
+2
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kiT3MYmlAHmw3uID",
+"type": "text",
+"text": "1-2 basilisks",
+"description": "1-2 basilisks",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6MF43tt0DrQfWkhw",
+"type": "text",
+"text": "2-8 ghouls",
+"description": "2-8 ghouls",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "cueQeNvKI7NP1zqw",
+"type": "text",
+"text": "Wight",
+"description": "Wight",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "b3x4uifJ6Dzd6d6q",
+"type": "text",
+"text": "Humans (special: slave merchant party)",
+"description": "Humans (special: slave merchant party)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "i1j6kfOy4Rw9VYUZ",
+"name": "Slave Lords: Cemetery Encounters",
+"formula": "1d8",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Roll d6 each turn on the cemetery paths; 1-3 means roll on this table.</p>",
+"results": [
+{
+"_id": "YrXBSeikKLvgKWdR",
+"type": "text",
+"text": "Branches and weeds close in behind the last person; going back means cutting through the overgrowth.",
+"description": "Branches and weeds close in behind the last person; going back means cutting through the overgrowth.",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "GA4w7i0VHM7j4R7u",
+"type": "text",
+"text": "A tree branch strikes a random character once as a 2 HD monster: 1-6 damage.",
+"description": "A tree branch strikes a random character once as a 2 HD monster: 1-6 damage.",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "X3fcgQO8souPYXaN",
+"type": "text",
+"text": "A bush branch tries to pick a random character&#x27;s pocket (65%); failing by more than 20% is noticed. A small random item is taken.",
+"description": "A bush branch tries to pick a random character&#x27;s pocket (65%); failing by more than 20% is noticed. A small random item is taken.",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "CCWLsK1b5qYrO0HO",
+"type": "text",
+"text": "2-8 giant worker ants attack (AC 3, MV 18&quot;, HD 2, 9 hp each, 1-6).",
+"description": "2-8 giant worker ants attack (AC 3, MV 18&quot;, HD 2, 9 hp each, 1-6).",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "0oo2vlxPzjcAMwZz",
+"type": "text",
+"text": "Weeds entwine legs: save vs. paralyzation or entangled until freed by others (or killed by a wandering monster).",
+"description": "Weeds entwine legs: save vs. paralyzation or entangled until freed by others (or killed by a wandering monster).",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zKkH1YEGpkV4eKCW",
+"type": "text",
+"text": "2-5 ghouls attack (AC 6, MV 9&quot;, HD 2, 1-3/1-3/1-6, paralysis).",
+"description": "2-5 ghouls attack (AC 6, MV 9&quot;, HD 2, 1-3/1-3/1-6, paralysis).",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "o6iURmT4bLD9bG7H",
+"type": "text",
+"text": "Weeds and bushes block the way ahead; further progress only by cutting (MV 1&quot;).",
+"description": "Weeds and bushes block the way ahead; further progress only by cutting (MV 1&quot;).",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DjSlYgLseIDV2YYS",
+"type": "text",
+"text": "A tree falls across the path at a random character: attacks once as an 8 HD monster for 4-24.",
+"description": "A tree falls across the path at a random character: attacks once as an 8 HD monster for 4-24.",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "OO3Q2SeSzQjZKtZz",
+"name": "Slave Lords: Sewer Encounters",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check 1 in 6 each turn on the sewer level.</p>",
+"results": [
+{
+"_id": "79TQ13dROLOiPJxO",
+"type": "text",
+"text": "1-4 aspis drones",
+"description": "1-4 aspis drones",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "eLmc499dNIphxt6D",
+"type": "text",
+"text": "2-12 orcs (10% with an ogre)",
+"description": "2-12 orcs (10% with an ogre)",
+"range": [
+2,
+3
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "WSXPg0W3Bvf68rRU",
+"type": "text",
+"text": "Slave band: 2-12 slaves and 2-8 orc drivers (25% with human F6-7 and half-orc interpreter)",
+"description": "Slave band: 2-12 slaves and 2-8 orc drivers (25% with human F6-7 and half-orc interpreter)",
+"range": [
+4,
+5
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "maW379UATdNn3gyk",
+"type": "text",
+"text": "2-20 giant rats",
+"description": "2-20 giant rats",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "YNUiFJw2SINblA9d",
+"type": "text",
+"text": "1-2 giant weasels",
+"description": "1-2 giant weasels",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "XD3XvncDPGXVrmQu",
+"type": "text",
+"text": "1 green slime",
+"description": "1 green slime",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "HsYJIdW9lCWqZQIC",
+"type": "text",
+"text": "1-3 dopplegangers (50% posing as orcs)",
+"description": "1-3 dopplegangers (50% posing as orcs)",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "MROkRPzm05XyiaKF",
+"type": "text",
+"text": "1-6 crocodiles",
+"description": "1-6 crocodiles",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "g261BLoeu67xheqU",
+"name": "Slave Lords: Drachensgrab Hills Encounters",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check once a day. Each 17-20 shifts all later rolls by 1 toward the nearest special encounter; a shifted roll counts only if it reaches a special encounter.</p>",
+"results": [
+{
+"_id": "CukAdebRT5CQPSjk",
+"type": "text",
+"text": "Special encounter",
+"description": "Special encounter",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zdb13BFh3GCeua8S",
+"type": "text",
+"text": "Humanoid patrol",
+"description": "Humanoid patrol",
+"range": [
+2,
+6
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "HdMUzaj4fHZNK0EL",
+"type": "text",
+"text": "Orc raiding party",
+"description": "Orc raiding party",
+"range": [
+7,
+8
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "JsbJKlpNXupPOFn8",
+"type": "text",
+"text": "Humanoid scout spotted",
+"description": "Humanoid scout spotted",
+"range": [
+9,
+12
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "tmlgr3z61YJgWOzE",
+"type": "text",
+"text": "Wildman scout spotted (in wildman territory; else humanoid scout)",
+"description": "Wildman scout spotted (in wildman territory; else humanoid scout)",
+"range": [
+13,
+14
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "HE0ekx0mxJegRSsX",
+"type": "text",
+"text": "Special encounter",
+"description": "Special encounter",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "oBey4Ir2zrOJA9PZ",
+"type": "text",
+"text": "No encounter",
+"description": "No encounter",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "p0V5zoW3OTP9fxzZ",
+"type": "text",
+"text": "Rain (and shift later rolls one toward the nearest special encounter)",
+"description": "Rain (and shift later rolls one toward the nearest special encounter)",
+"range": [
+17,
+20
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "CxcFfCXQb208DdHO",
+"name": "Slave Lords: Hill Special Encounters",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Each special encounter is used only once; choose when location matters.</p>",
+"results": [
+{
+"_id": "yIbn8uLHHpIeWpy2",
+"type": "text",
+"text": "Wildmen&#x27;s Quandary",
+"description": "Wildmen&#x27;s Quandary",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fVzmdtsxyF6qJSNM",
+"type": "text",
+"text": "Mercy",
+"description": "Mercy",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zU9KmcCpmigiKASn",
+"type": "text",
+"text": "Thundering Herd",
+"description": "Thundering Herd",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ex9L9XSxUVrn0MIU",
+"type": "text",
+"text": "The Dogs",
+"description": "The Dogs",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "mA2xlNxQVI6y7NYR",
+"type": "text",
+"text": "Wings!",
+"description": "Wings!",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "T1NYJXfYxlQpUxmx",
+"type": "text",
+"text": "That Old Orc Hustle",
+"description": "That Old Orc Hustle",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "Em4TzjUHsBQatWzN",
+"name": "Slave Lords: Variable Leader Locations",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>F = hill fort key, D = dungeon key. Roll once each time the party invades; it places all leaders.</p>",
+"results": [
+{
+"_id": "ryEWgTsGuxnlosQN",
+"type": "text",
+"text": "Markessa D22; Icar F35; Executioner F32; Blackthorn D25f; Guliyet D29; Adhu F18f",
+"description": "Markessa D22; Icar F35; Executioner F32; Blackthorn D25f; Guliyet D29; Adhu F18f",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "NYhUarMPT1BvWN68",
+"type": "text",
+"text": "Markessa D25f; Icar D19; Executioner F35; Blackthorn D25f; Guliyet F8c; Adhu D22",
+"description": "Markessa D25f; Icar D19; Executioner F35; Blackthorn D25f; Guliyet F8c; Adhu D22",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "0dbjeLhmAKblGacL",
+"type": "text",
+"text": "Markessa D35; Icar D22; Executioner D12; Blackthorn D28; Guliyet F25; Adhu F20",
+"description": "Markessa D35; Icar D22; Executioner D12; Blackthorn D28; Guliyet F25; Adhu F20",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fODP6WMIDqqMb0Yg",
+"type": "text",
+"text": "Markessa F39; Icar F39; Executioner F20; Blackthorn D22; Guliyet D12; Adhu F35",
+"description": "Markessa F39; Icar F39; Executioner F20; Blackthorn D22; Guliyet D12; Adhu F35",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "PWkpEeuk1EvU3OqO",
+"type": "text",
+"text": "Markessa D13; Icar F32; Executioner F32; Blackthorn F35; Guliyet D22; Adhu F31",
+"description": "Markessa D13; Icar F32; Executioner F32; Blackthorn F35; Guliyet D22; Adhu F31",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "sCYaXSfSFstRba81",
+"type": "text",
+"text": "Markessa F35; Icar D28v; Executioner F11; Blackthorn F17b; Guliyet D1; Adhu F14",
+"description": "Markessa F35; Icar D28v; Executioner F11; Blackthorn F17b; Guliyet D1; Adhu F14",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "guzM3mcip4YJSPLa",
+"name": "Slave Lords: Hill Fort Encounters",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check each turn, 1 on d6; never in the haunt&#x27;s area or the haunted west wing.</p>",
+"results": [
+{
+"_id": "p7TGpkHMv7CEyyN8",
+"type": "text",
+"text": "3-12 hobgoblins on patrol",
+"description": "3-12 hobgoblins on patrol",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "uZz1FAEpQkm04CL5",
+"type": "text",
+"text": "Shaman Adhu plus 2-8 hobgoblins",
+"description": "Shaman Adhu plus 2-8 hobgoblins",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "MyIwh6NTq6SXZD2m",
+"type": "text",
+"text": "2-8 war dogs",
+"description": "2-8 war dogs",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Y7RqtCDqNqR5L9od",
+"type": "text",
+"text": "1-3 carnivorous apes",
+"description": "1-3 carnivorous apes",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "FpttVxSEUMYYxkAL",
+"type": "text",
+"text": "2-12 gnolls",
+"description": "2-12 gnolls",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "JLO78JN4DlhZPHp6",
+"type": "text",
+"text": "Escaped slave (Lady Morwin Elissar)",
+"description": "Escaped slave (Lady Morwin Elissar)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "SJNmw94jvew8QT3Z",
+"name": "Slave Lords: Stockade Dungeon Wandering Monsters",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check each turn, 1 on d6; corridors and empty rooms only.</p>",
+"results": [
+{
+"_id": "yTc5e04KrCiaxJ3M",
+"type": "text",
+"text": "4-24 giant rats",
+"description": "4-24 giant rats",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "5dxlsYMXufg8AVn0",
+"type": "text",
+"text": "Baby boggle",
+"description": "Baby boggle",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "eGJtmz7iRGew4TFQ",
+"type": "text",
+"text": "Goblin patrol (6-15)",
+"description": "Goblin patrol (6-15)",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "C0CaNH5DwhYTUxkr",
+"type": "text",
+"text": "Witch doctor Guliyet and 3-12 goblins (OCR shows 4-13)",
+"description": "Witch doctor Guliyet and 3-12 goblins (OCR shows 4-13)",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VNv4Z0TzWnHK1mup",
+"type": "text",
+"text": "1-3 wolves",
+"description": "1-3 wolves",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "CYivyL0Ku0Zf92d5",
+"type": "text",
+"text": "Haunt (escaped slave)",
+"description": "Haunt (escaped slave)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "nNnpBRsBPay37Iee",
+"name": "Slave Lords: Caveling Caves Encounters",
+"formula": "1d12",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check every two turns of travel, 1 on d10.</p>",
+"results": [
+{
+"_id": "ZeCFSirdfat4Y7Wj",
+"type": "text",
+"text": "Caveling (DM&#x27;s creation)",
+"description": "Caveling (DM&#x27;s creation)",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "SWSuAkSwSiXCuq7r",
+"type": "text",
+"text": "Become lost or reach a dead end",
+"description": "Become lost or reach a dead end",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6UoEHma3f2nPsiET",
+"type": "text",
+"text": "Cave beetle (AC 5, MV 12&quot;, HD 2+2, 1-6)",
+"description": "Cave beetle (AC 5, MV 12&quot;, HD 2+2, 1-6)",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "pVAvpycnG66knCFj",
+"type": "text",
+"text": "Pit fall (1-4 if not detected)",
+"description": "Pit fall (1-4 if not detected)",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "PdhHnaD5Mwp3yKNZ",
+"type": "text",
+"text": "Dripping water (drinkable on 1-4 on d6)",
+"description": "Dripping water (drinkable on 1-4 on d6)",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bCn6f1z1HdIwhSiJ",
+"type": "text",
+"text": "2-5 giant rats (AC 7, MV 12&quot;, HD 1/2, 1-3)",
+"description": "2-5 giant rats (AC 7, MV 12&quot;, HD 1/2, 1-3)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "CS178OMzjdBvaSk4",
+"type": "text",
+"text": "1-4 giant centipedes (AC 9, MV 15&quot;, HD 1/4, poison)",
+"description": "1-4 giant centipedes (AC 9, MV 15&quot;, HD 1/4, poison)",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ZqT2fPJB1NgaodJG",
+"type": "text",
+"text": "A sound is heard (may lead to an encounter or a trap)",
+"description": "A sound is heard (may lead to an encounter or a trap)",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "imwU2nQUHh5IwOFa",
+"type": "text",
+"text": "Fungus (edible on 1-2 on d6)",
+"description": "Fungus (edible on 1-2 on d6)",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6nYKSUm6tvo6dNqk",
+"type": "text",
+"text": "Stone chips (usable as tools or weapons)",
+"description": "Stone chips (usable as tools or weapons)",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9NbMvNCA7peYPqLA",
+"type": "text",
+"text": "1-2 cave spiders (AC 8, MV 6&quot;/15&quot;, HD 1+1, 1 plus poison, save at +2)",
+"description": "1-2 cave spiders (AC 8, MV 6&quot;/15&quot;, HD 1+1, 1 plus poison, save at +2)",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "2IQJjKyyPc7xovMx",
+"type": "text",
+"text": "Cave lizard (AC 5, MV 15&quot;, HD 3+1, 1-8)",
+"description": "Cave lizard (AC 5, MV 15&quot;, HD 3+1, 1-8)",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "CEKXi2kfLsAkMMxr",
+"name": "Slave Lords: Drachensgrab Wilderness Encounters",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check day and night, 1-4 on d10. Row 42 is missing from the printed table (40-41 then 43-46); it is folded into the goblin row here. Galeb duhr is printed at &#x27;20&#x27;, overlapping the flind row.</p>",
+"results": [
+{
+"_id": "PVhubcaa19CPLs5F",
+"type": "text",
+"text": "Bugbear war party: 30 (AC 5, MV 9&quot;, HD 3+1, 17 hp, 2-8) and leader (AC 3, HD 4, 30 hp, 2-8+2)",
+"description": "Bugbear war party: 30 (AC 5, MV 9&quot;, HD 3+1, 17 hp, 2-8) and leader (AC 3, HD 4, 30 hp, 2-8+2)",
+"range": [
+1,
+5
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jcEbg2ALtTK6qs47",
+"type": "text",
+"text": "Caravan (see text)",
+"description": "Caravan (see text)",
+"range": [
+6,
+10
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "oBRBLdSnDSIg6S42",
+"type": "text",
+"text": "Escaped slave (AC 10, MV 12&quot;, HD 1, 3 hp, 1-6)",
+"description": "Escaped slave (AC 10, MV 12&quot;, HD 1, 3 hp, 1-6)",
+"range": [
+11,
+14
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "nLlGXTspbG00IQ8l",
+"type": "text",
+"text": "2 firbolgs (AC 2, MV 15&quot;, HD 13+2, 60 hp, damage as printed 3-18+10)",
+"description": "2 firbolgs (AC 2, MV 15&quot;, HD 13+2, 60 hp, damage as printed 3-18+10)",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "WQ8l0I6SpSVwKlsO",
+"type": "text",
+"text": "Flind hunting party: 10 (AC 5, MV 12&quot;, HD 2+3, 11 hp, 1-6) and leader (AC 3, HD 3, 14 hp, 2-8)",
+"description": "Flind hunting party: 10 (AC 5, MV 12&quot;, HD 2+3, 11 hp, 1-6) and leader (AC 3, HD 3, 14 hp, 2-8)",
+"range": [
+16,
+20
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "NmyigSQspOq8xc7N",
+"type": "text",
+"text": "8 giant bats (AC 8, MV 1&quot;/18&quot;, HD 1/2, 3 hp, 1-2); the book also lists galeb duhr (1, AC -2, MV 6&quot;, HD 9, 44 hp, 2 attacks 3-18) at &#x27;20&#x27;",
+"description": "8 giant bats (AC 8, MV 1&quot;/18&quot;, HD 1/2, 3 hp, 1-2); the book also lists galeb duhr (1, AC -2, MV 6&quot;, HD 9, 44 hp, 2 attacks 3-18) at &#x27;20&#x27;",
+"range": [
+21,
+24
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9qgp4CMMBFpHlGNn",
+"type": "text",
+"text": "Giant ram and flock: 5 (AC 6, MV 15&quot;, HD 4, 21 hp, 2-12)",
+"description": "Giant ram and flock: 5 (AC 6, MV 15&quot;, HD 4, 21 hp, 2-12)",
+"range": [
+25,
+28
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "wg1AWVs4r9SOudMB",
+"type": "text",
+"text": "Gnoll hunting party: 25 (AC 5, MV 9&quot;, HD 2, 9 hp, 1-8) and leader (AC 4, HD 3, 13 hp, 1-8+1)",
+"description": "Gnoll hunting party: 25 (AC 5, MV 9&quot;, HD 2, 9 hp, 1-8) and leader (AC 4, HD 3, 13 hp, 1-8+1)",
+"range": [
+29,
+35
+],
+"weight": 7,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "agga0DZfcGm1ArM6",
+"type": "text",
+"text": "Gnoll war party: 50 (AC 5, HD 2, 12 hp, 1-8) and 2 leaders (AC 3, HD 4, 20 hp, 1-10)",
+"description": "Gnoll war party: 50 (AC 5, HD 2, 12 hp, 1-8) and 2 leaders (AC 3, HD 4, 20 hp, 1-10)",
+"range": [
+36,
+39
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bk2lcEyHPeXZqk7v",
+"type": "text",
+"text": "Goblin war party: 60 (AC 6, MV 6&quot;, HD 1-1, 3 hp, 1-6) and 4 leaders (AC 5, HD 1, 5 hp, 1-8)",
+"description": "Goblin war party: 60 (AC 6, MV 6&quot;, HD 1-1, 3 hp, 1-6) and 4 leaders (AC 5, HD 1, 5 hp, 1-8)",
+"range": [
+40,
+42
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jDi4AV6MgYfxliCs",
+"type": "text",
+"text": "4 hill giants (AC 4, MV 12&quot;, HD 8+2, 43 hp, 2-16)",
+"description": "4 hill giants (AC 4, MV 12&quot;, HD 8+2, 43 hp, 2-16)",
+"range": [
+43,
+46
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "8fHqnkyMGmW3Z6bY",
+"type": "text",
+"text": "Hobgoblin raiders: 50 (AC 5, MV 9&quot;, HD 1+1, 7 hp, 1-8) and 4 leaders (AC 4, HD 2, 11 hp, 1-8+2)",
+"description": "Hobgoblin raiders: 50 (AC 5, MV 9&quot;, HD 1+1, 7 hp, 1-8) and 4 leaders (AC 4, HD 2, 11 hp, 1-8+2)",
+"range": [
+47,
+50
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fijLcuvlkV0So83t",
+"type": "text",
+"text": "Suderham hunters: 6 (AC 8, MV 12&quot;, HD 1, 6 hp, 1-6)",
+"description": "Suderham hunters: 6 (AC 8, MV 12&quot;, HD 1, 6 hp, 1-6)",
+"range": [
+51,
+54
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "iW21X26Bhu2ouakn",
+"type": "text",
+"text": "Kobold spies: 2 (AC 7, MV 6&quot;, HD 1/2, 2 hp, 1-4)",
+"description": "Kobold spies: 2 (AC 7, MV 6&quot;, HD 1/2, 2 hp, 1-4)",
+"range": [
+55,
+56
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "spWcbZ15gmPaUQm3",
+"type": "text",
+"text": "2 mountain giants (AC 4, MV 12&quot;, HD 12, 60 hp, 4-40)",
+"description": "2 mountain giants (AC 4, MV 12&quot;, HD 12, 60 hp, 4-40)",
+"range": [
+57,
+57
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "F00uNMSuqijQ0sf4",
+"type": "text",
+"text": "12 norker raiders (AC 3, MV 9&quot;, HD 1+2, 7 hp, 2 attacks, 1-3 and illegible)",
+"description": "12 norker raiders (AC 3, MV 9&quot;, HD 1+2, 7 hp, 2 attacks, 1-3 and illegible)",
+"range": [
+58,
+61
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "rtHjQtM3xEl99dFl",
+"type": "text",
+"text": "2 ogre magi (AC 4, MV 9&quot;/15&quot;, HD 5+2, 31 hp, 1-12)",
+"description": "2 ogre magi (AC 4, MV 9&quot;/15&quot;, HD 5+2, 31 hp, 1-12)",
+"range": [
+62,
+67
+],
+"weight": 6,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "l7VM1Iqwd3ANG2Bc",
+"type": "text",
+"text": "8 ogres (AC 5, MV 9&quot;, HD 4+1, 22 hp, 1-10)",
+"description": "8 ogres (AC 5, MV 9&quot;, HD 4+1, 22 hp, 1-10)",
+"range": [
+68,
+75
+],
+"weight": 8,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DpnOxBgz2Q8Cxfuh",
+"type": "text",
+"text": "Orc raiders: 100 (AC 6, MV 9&quot;, HD 1, 6 hp, 1-8) and 10 leaders (AC 4, HD 3, 16 hp, 1-8+2)",
+"description": "Orc raiders: 100 (AC 6, MV 9&quot;, HD 1, 6 hp, 1-8) and 10 leaders (AC 4, HD 3, 16 hp, 1-8+2)",
+"range": [
+76,
+80
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "K5HxFClzyvzrbAEY",
+"type": "text",
+"text": "5 owlbears (AC 5, MV 12&quot;, HD 5+2, 27 hp, 1-6/1-6/2-12)",
+"description": "5 owlbears (AC 5, MV 12&quot;, HD 5+2, 27 hp, 1-6/1-6/2-12)",
+"range": [
+81,
+84
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "N3iXl56hdtYNmjpG",
+"type": "text",
+"text": "3 stone giants (AC 0, MV 12&quot;, HD 9+2, 43 hp, 3-18)",
+"description": "3 stone giants (AC 0, MV 12&quot;, HD 9+2, 43 hp, 3-18)",
+"range": [
+85,
+88
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Z4J7o2dkKCKHSiv0",
+"type": "text",
+"text": "Troll raiders: 10 (AC 4, MV 12&quot;, HD 6+6, 33 hp, 5-8/5-8/2-12) and a giant troll leader (AC 4, HD 8, 40 hp, 2-16)",
+"description": "Troll raiders: 10 (AC 4, MV 12&quot;, HD 6+6, 33 hp, 5-8/5-8/2-12) and a giant troll leader (AC 4, HD 8, 40 hp, 2-16)",
+"range": [
+89,
+96
+],
+"weight": 8,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "IvdAOa985ZXj6RL5",
+"type": "text",
+"text": "8 verbeeg (AC 4, MV 18&quot;, HD 5+5, 27 hp, 1-10+4)",
+"description": "8 verbeeg (AC 4, MV 18&quot;, HD 5+5, 27 hp, 1-10+4)",
+"range": [
+97,
+100
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "kotj4Nc2qinTRHs5",
+"name": "Slave Lords: Drachensgrab Cave Encounters",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check each turn, 1 in 8.</p>",
+"results": [
+{
+"_id": "HopvjVmMppoecNBd",
+"type": "text",
+"text": "2-8 bugbears",
+"description": "2-8 bugbears",
+"range": [
+1,
+25
+],
+"weight": 25,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "h2ewLXPA1SAx9uts",
+"type": "text",
+"text": "2-8 gnolls",
+"description": "2-8 gnolls",
+"range": [
+26,
+50
+],
+"weight": 25,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9KsEUI8Kg0JMaiHG",
+"type": "text",
+"text": "1 leprechaun",
+"description": "1 leprechaun",
+"range": [
+51,
+60
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dw3EYWrc5dwlDvkp",
+"type": "text",
+"text": "1-2 leucrottas",
+"description": "1-2 leucrottas",
+"range": [
+61,
+70
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "qi19TJZ1ZiTtbbLt",
+"type": "text",
+"text": "1-4 ogres",
+"description": "1-4 ogres",
+"range": [
+71,
+80
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AMmB6hBPZaFA7Mqc",
+"type": "text",
+"text": "1-2 giant spiders",
+"description": "1-2 giant spiders",
+"range": [
+81,
+90
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "xH47VgscunJedsMl",
+"type": "text",
+"text": "1-4 wights",
+"description": "1-4 wights",
+"range": [
+91,
+100
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "mnfYCEuLG0JQNo2S",
+"name": "Slave Lords: Suderham Encounters (Night)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Slave Lords",
+"description": "<p>Check each turn, 1 in 6. See the DMG City/Town Encounters explanations.</p>",
+"results": [
+{
+"_id": "mOJdY5DMP677dOXn",
+"type": "text",
+"text": "Assassin",
+"description": "Assassin",
+"range": [
+1,
+5
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "xthTjZfFAvNTUZ2V",
+"type": "text",
+"text": "Bandits",
+"description": "Bandits",
+"range": [
+6,
+10
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "95MxlmwdZAexFu4L",
+"type": "text",
+"text": "Beggar",
+"description": "Beggar",
+"range": [
+11,
+25
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3okXgzr0CnqvCU6s",
+"type": "text",
+"text": "Cleric",
+"description": "Cleric",
+"range": [
+26,
+30
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "MiYyNDGXvbr4yKQq",
+"type": "text",
+"text": "Drunk",
+"description": "Drunk",
+"range": [
+31,
+45
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "nzQALVsNdMTJjSbm",
+"type": "text",
+"text": "Ghoul or ghast",
+"description": "Ghoul or ghast",
+"range": [
+46,
+50
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "5PXrZnx70jL9Pcv6",
+"type": "text",
+"text": "Guard patrol (doubled if the alarm was raised at the valley entrance)",
+"description": "Guard patrol (doubled if the alarm was raised at the valley entrance)",
+"range": [
+51,
+70
+],
+"weight": 20,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DmMpGcEK05WEf40r",
+"type": "text",
+"text": "Harlot",
+"description": "Harlot",
+"range": [
+71,
+80
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3bNKSYCdqb7EJFOe",
+"type": "text",
+"text": "Rakshasa",
+"description": "Rakshasa",
+"range": [
+81,
+82
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "4ONHHJcUi3qTVdD4",
+"type": "text",
+"text": "1-10 slavers (decadent boors who want to talk business)",
+"description": "1-10 slavers (decadent boors who want to talk business)",
+"range": [
+83,
+88
+],
+"weight": 6,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jwGW1XMyntKEPEqJ",
+"type": "text",
+"text": "Thief",
+"description": "Thief",
+"range": [
+89,
+97
+],
+"weight": 9,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DlVXKzedeqt1Fw7N",
+"type": "text",
+"text": "Wight",
+"description": "Wight",
+"range": [
+98,
+100
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+}
+]
+}
+]

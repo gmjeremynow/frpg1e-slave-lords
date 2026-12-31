@@ -1,0 +1,19 @@
+{
+  "id": "frpg1e-slave-lords",
+  "title": "Scourge of the Slave Lords for 1e FRPG",
+  "description": "The A1-A4 Slave Lords series (Scourge of the Slave Lords compilation) for the 1E Fantasy RPG: 32 scenes from the colour maps (the Temple and Sewers of the Undercity, the Stockade with its upper floors, gatehouse and curtain wall, the Stockade dungeon, the volcano caves, Suderham and its catacombs, the island, the Dungeons of the Slave Lords in two halves with the detail areas, and the connecting chapter maps) with walls, doors and a pin on every keyed area; 14 journals covering all nine chapters; 295 monsters, characters and the nine tournament pre-generated characters; 104 items; and 18 roll tables. Requires your own copy of the book. Imports into the world on first load.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [ { "name": "Jeremy Clifford" } ],
+  "relationships": {
+    "systems": [
+      { "id": "frpg1e", "type": "system", "compatibility": { "minimum": "0.38.0" },
+        "manifest": "https://github.com/gmjeremynow/frpg1e/releases/latest/download/system.json" }
+    ]
+  },
+  "esmodules": [ "scripts/slave-lords.mjs" ],
+  "library": false,
+  "url": "https://github.com/gmjeremynow/frpg1e-slave-lords",
+  "manifest": "https://github.com/gmjeremynow/frpg1e-slave-lords/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/frpg1e-slave-lords/releases/download/v0.1.0/frpg1e-slave-lords.zip"
+}
